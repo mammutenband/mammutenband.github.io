@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mammuten front page</title>
+<meta name="claude:search" content="A front page for the Thessaloniki band Mammuten in a cave-painting style: black stone and white paper, chalk line drawings and a thin geometric wordmark. A shaggy mammoth silhouette walks along a hand-drawn line under the nav bar to the link you click or the section you scroll to. Sections for releases with streaming links, compilations, where to listen and social links to follow. Static site for GitHub Pages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#fafaf9;--stone:#202020;--deep:#171717;--chalk:#f3f3f1;--grey:#6d6d6a;--ochre:#b8462b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--paper);color:var(--stone);font:17px/1.6 "Josefin Sans",Futura,"Century Gothic",sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;height:auto;display:block}
+h2,h3{font-weight:300;line-height:1.05;margin:0}
+h2{font-size:clamp(36px,5.5vw,56px)}
+h3{font-size:clamp(26px,3.4vw,36px);font-weight:400}
+p{max-width:62ch}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.dark{background:var(--stone);color:var(--chalk)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:4px 24px 0;border-radius:999px;background:var(--stone);color:var(--chalk);font-weight:600;text-decoration:none;border:2px solid var(--stone)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.dark .btn,.hero .btn{background:var(--chalk);color:var(--stone);border-color:var(--chalk)}
+.dark .btn.ghost,.hero .btn.ghost{background:transparent;color:var(--chalk)}
+.btn:hover{background:var(--ochre);border-color:var(--ochre);color:#fff}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.note{font-size:14px;color:var(--grey)}
+.dark .note{color:#a3a3a0}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* hand-drawn line used under the nav and between sections */
+.rule{height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 10'%3E%3Cpath d='M0 5Q30 3 60 5.5T120 4.5T180 5.6T240 5' fill='none' stroke='%23202020' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M0 6.4Q40 5 80 6.6T160 5.8T240 6.5' fill='none' stroke='%23202020' stroke-width='1' opacity='.6'/%3E%3C/svg%3E") repeat-x left center/240px 10px}
+
+/* ---------- header + walking mammoth ---------- */
+/* twilight sky with stars behind the nav */
+header{position:sticky;top:0;z-index:10;isolation:isolate;background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 10'%3E%3Cpath d='M0 5Q30 3 60 5.5T120 4.5T180 5.6T240 5' fill='none' stroke='%23202020' stroke-width='2.6' stroke-linecap='round'/%3E%3Cpath d='M0 6.4Q40 5 80 6.6T160 5.8T240 6.5' fill='none' stroke='%23202020' stroke-width='1' opacity='.6'/%3E%3C/svg%3E") repeat-x left bottom/240px 10px,
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1100' height='34'%3E%3Cg fill='%238a5466'%3E%3Cpath d='M-10 34L-10 16.0 L8 16.1 L16 16.9 L24 17.5 L32 17.1 L40 15.9 L48 14.9 L56 14.5 L64 14.9 L72 15.3 L80 15.3 L88 15.3 L96 16.0 L104 17.8 L112 20.3 L120 22.4 L128 23.4 L136 23.5 L144 23.3 L152 23.5 L160 24.0 L168 24.0 L176 23.4 L184 22.4 L192 21.9 L200 22.5 L208 23.7 L216 24.6 L224 24.5 L232 23.6 L240 22.8 L248 22.4 L256 22.5 L264 22.3 L272 21.6 L280 20.8 L288 20.7 L296 21.9 L304 24.0 L312 25.9 L320 26.9 L328 27.2 L336 27.4 L344 27.9 L352 28.5 L360 28.5 L368 27.5 L376 26.1 L384 25.2 L392 25.3 L400 26.0 L408 26.4 L416 25.9 L424 24.7 L432 23.5 L440 22.7 L448 22.0 L456 20.8 L464 18.8 L472 16.7 L480 15.3 L488 15.3 L496 16.2 L504 17.2 L512 17.6 L520 17.7 L528 18.1 L536 18.9 L544 19.9 L552 20.3 L560 19.6 L568 18.6 L576 18.1 L584 18.6 L592 19.8 L600 20.7 L608 21.0 L616 20.7 L624 20.6 L632 20.9 L640 21.2 L648 20.7 L656 19.1 L664 17.1 L672 15.8 L680 15.7 L688 16.4 L696 17.1 L704 17.5 L712 17.8 L720 18.7 L728 20.2 L736 21.9 L744 22.8 L752 22.8 L760 22.3 L768 22.2 L776 23.2 L784 24.7 L792 26.1 L800 26.8 L808 27.2 L816 27.9 L824 29.1 L832 30.1 L840 30.1 L848 28.8 L856 26.8 L864 25.2 L872 24.4 L880 24.1 L888 23.7 L896 22.9 L904 22.1 L912 22.0 L920 22.8 L928 23.7 L936 23.8 L944 23.0 L952 21.7 L960 20.9 L968 20.9 L976 21.5 L984 22.0 L992 22.0 L1000 22.0 L1008 22.6 L1016 24.0 L1024 25.3 L1032 25.7 L1040 24.7 L1048 23.0 L1056 21.5 L1064 20.6 L1072 20.0 L1080 19.0 L1088 17.6 L1096 16.3 L1110 16.3 L1110 34Z'/%3E%3Cpath d='M300 33L312 12L318 10H372L378 12L392 33Z'/%3E%3Cpath d='M760 30V16L754 9M760 19L767 11L771 10M767 11L766 6M760 16L761 6M754 9L750 7' stroke='%238a5466' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M930 31l5-4 6 .6 3 3.4zM120 31l4-3 5 .5 2 2.5z'/%3E%3C/g%3E%3C/svg%3E") repeat-x left bottom/1100px 34px,
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='56'%3E%3Cpath fill='%23b97a84' d='M-10 56L-10 23.9 L8 24.1 L16 25.9 L24 28.5 L32 30.6 L40 31.4 L48 31.0 L56 30.3 L64 30.1 L72 30.6 L80 31.3 L88 31.2 L96 30.1 L104 28.4 L112 27.2 L120 27.4 L128 28.9 L136 30.9 L144 32.1 L152 32.1 L160 31.1 L168 30.1 L176 29.6 L184 29.8 L192 29.9 L200 29.1 L208 27.3 L216 25.2 L224 24.0 L232 24.6 L240 26.9 L248 29.9 L256 32.6 L264 34.4 L272 35.8 L280 37.6 L288 40.2 L296 43.1 L304 45.3 L312 46.0 L320 45.0 L328 43.2 L336 41.8 L344 41.6 L352 42.2 L360 43.0 L368 42.9 L376 42.0 L384 40.9 L392 40.4 L400 40.9 L408 41.9 L416 42.1 L424 40.9 L432 38.2 L440 35.1 L448 32.8 L456 31.7 L464 31.6 L472 31.7 L480 31.2 L488 30.5 L496 30.2 L504 31.1 L512 33.5 L520 36.3 L528 38.3 L536 38.8 L544 37.7 L552 36.0 L560 34.7 L568 34.0 L576 33.5 L584 32.3 L592 30.1 L600 27.4 L608 25.2 L616 24.5 L624 25.2 L632 26.6 L640 27.5 L648 27.2 L656 26.0 L664 24.9 L672 24.5 L680 25.0 L688 25.7 L696 25.7 L704 24.8 L712 23.6 L720 23.4 L728 24.8 L736 27.9 L744 31.5 L752 34.6 L760 36.6 L768 37.8 L776 39.0 L784 40.8 L792 42.8 L800 44.1 L808 43.9 L816 42.1 L824 39.5 L832 37.4 L840 36.6 L848 37.0 L856 37.7 L864 37.9 L872 37.4 L880 36.7 L888 36.8 L896 37.9 L904 39.6 L912 40.8 L920 40.6 L928 39.1 L936 37.1 L944 35.9 L952 35.9 L960 36.9 L968 37.9 L976 38.4 L984 38.2 L992 38.1 L1000 38.9 L1008 40.7 L1016 42.8 L1024 44.0 L1032 43.4 L1040 41.1 L1048 38.1 L1056 35.4 L1064 33.6 L1072 32.2 L1080 30.4 L1088 27.8 L1096 24.9 L1104 22.7 L1112 22.0 L1120 23.0 L1128 24.8 L1136 26.2 L1144 26.4 L1152 25.8 L1160 25.0 L1168 25.1 L1176 26.0 L1184 27.1 L1192 27.6 L1200 27.1 L1208 26.1 L1216 25.9 L1224 27.1 L1232 29.8 L1240 32.9 L1248 35.2 L1256 36.3 L1264 36.4 L1272 36.3 L1280 36.8 L1288 37.5 L1296 37.8 L1304 36.9 L1312 34.5 L1320 31.7 L1328 29.7 L1336 29.2 L1344 30.3 L1352 32.0 L1360 33.3 L1368 34.0 L1376 34.5 L1384 35.7 L1392 37.9 L1400 40.6 L1408 42.8 L1416 43.5 L1424 42.8 L1432 41.4 L1440 40.5 L1448 40.8 L1456 42.0 L1464 43.1 L1472 43.5 L1480 43.0 L1488 42.3 L1496 42.3 L1504 43.2 L1512 44.4 L1520 44.6 L1528 43.2 L1536 40.1 L1544 36.5 L1552 33.4 L1560 31.4 L1568 30.2 L1576 29.0 L1584 27.2 L1592 25.2 L1600 23.9 L1610 23.9 L1610 56Z'/%3E%3Cpath fill='%23b97a84' d='M520 52L556 6L566 10L572 4L586 12L628 52Z'/%3E%3C/svg%3E") repeat-x left -300px bottom 2px/1600px 56px,
+  linear-gradient(#10122b 0%,#2a2450 30%,#5d3d6c 52%,#b4677a 70%,#e6987a 84%,#f4c592 100%)}
+.sky{position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='130'%3E%3Ccircle cx='235.2' cy='33.3' r='1.4' fill='%23fff6e8' opacity='0.56'/%3E%3Ccircle cx='264.1' cy='34.9' r='0.7' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='247.4' cy='36.4' r='0.7' fill='%23fff6e8' opacity='0.41'/%3E%3Ccircle cx='157.8' cy='7.1' r='1.4' fill='%23fff6e8' opacity='1'/%3E%3Ccircle cx='329.9' cy='35.3' r='0.9' fill='%23fff6e8' opacity='0.7'/%3E%3Ccircle cx='340.0' cy='36.5' r='0.7' fill='%23fff6e8' opacity='0.58'/%3E%3Ccircle cx='432.5' cy='5.5' r='0.6' fill='%23fff6e8' opacity='0.69'/%3E%3Ccircle cx='125.8' cy='3.7' r='0.9' fill='%23fff6e8' opacity='0.77'/%3E%3Ccircle cx='307.3' cy='12.9' r='0.7' fill='%23fff6e8' opacity='0.83'/%3E%3Ccircle cx='259.9' cy='11.1' r='0.8' fill='%23fff6e8' opacity='0.74'/%3E%3Ccircle cx='286.7' cy='26.2' r='0.8' fill='%23fff6e8' opacity='0.57'/%3E%3Ccircle cx='119.4' cy='18.2' r='0.6' fill='%23fff6e8' opacity='0.74'/%3E%3Ccircle cx='56.1' cy='8.0' r='0.8' fill='%23fff6e8' opacity='0.76'/%3E%3Ccircle cx='498.2' cy='21.4' r='0.7' fill='%23fff6e8' opacity='0.85'/%3E%3Ccircle cx='27.2' cy='23.0' r='1.2' fill='%23fff6e8' opacity='0.63'/%3E%3Ccircle cx='38.0' cy='37.2' r='1.4' fill='%23fff6e8' opacity='0.58'/%3E%3Ccircle cx='175.2' cy='19.4' r='0.6' fill='%23fff6e8' opacity='0.89'/%3E%3Ccircle cx='394.2' cy='8.6' r='0.7' fill='%23fff6e8' opacity='0.9'/%3E%3Ccircle cx='5.7' cy='28.0' r='0.9' fill='%23fff6e8' opacity='0.5'/%3E%3Ccircle cx='290.8' cy='27.1' r='0.7' fill='%23fff6e8' opacity='0.81'/%3E%3Ccircle cx='400.2' cy='25.5' r='0.9' fill='%23fff6e8' opacity='0.5'/%3E%3Ccircle cx='218.8' cy='13.9' r='0.8' fill='%23fff6e8' opacity='0.92'/%3E%3Ccircle cx='506.9' cy='35.2' r='0.6' fill='%23fff6e8' opacity='0.46'/%3E%3Ccircle cx='205.0' cy='49.8' r='0.6' fill='%23fff6e8' opacity='0.3'/%3E%3Ccircle cx='76.1' cy='26.7' r='0.6' fill='%23fff6e8' opacity='0.73'/%3E%3Ccircle cx='171.1' cy='18.6' r='0.6' fill='%23fff6e8' opacity='0.54'/%3E%3Ccircle cx='108.5' cy='37.6' r='0.6' fill='%23fff6e8' opacity='0.56'/%3E%3Ccircle cx='193.3' cy='27.4' r='1' fill='%23fff6e8' opacity='0.62'/%3E%3Ccircle cx='298.8' cy='22.5' r='0.7' fill='%23fff6e8' opacity='0.6'/%3E%3Ccircle cx='118.8' cy='36.2' r='1.2' fill='%23fff6e8' opacity='0.44'/%3E%3Ccircle cx='384.5' cy='26.7' r='0.9' fill='%23fff6e8' opacity='0.77'/%3E%3Ccircle cx='313.8' cy='25.6' r='0.6' fill='%23fff6e8' opacity='0.5'/%3E%3Ccircle cx='266.4' cy='16.3' r='1.2' fill='%23fff6e8' opacity='0.82'/%3E%3Ccircle cx='133.6' cy='48.1' r='0.8' fill='%23fff6e8' opacity='0.43'/%3E%3Ccircle cx='483.2' cy='28.7' r='0.9' fill='%23fff6e8' opacity='0.63'/%3E%3Ccircle cx='443.2' cy='36.4' r='0.8' fill='%23fff6e8' opacity='0.45'/%3E%3Ccircle cx='475.8' cy='15.9' r='0.9' fill='%23fff6e8' opacity='0.71'/%3E%3Ccircle cx='31.4' cy='11.9' r='0.8' fill='%23fff6e8' opacity='0.79'/%3E%3Ccircle cx='506.0' cy='7.2' r='0.7' fill='%23fff6e8' opacity='1'/%3E%3Ccircle cx='509.9' cy='38.8' r='1' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='306.7' cy='25.7' r='0.8' fill='%23fff6e8' opacity='0.72'/%3E%3Ccircle cx='500.6' cy='3.2' r='1.2' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='35.0' cy='19.4' r='0.7' fill='%23fff6e8' opacity='0.91'/%3E%3Ccircle cx='39.1' cy='32.6' r='1.2' fill='%23fff6e8' opacity='0.42'/%3E%3Ccircle cx='486.8' cy='15.3' r='0.8' fill='%23fff6e8' opacity='0.68'/%3E%3Ccircle cx='356.3' cy='52.4' r='0.9' fill='%23fff6e8' opacity='0.48'/%3E%3Ccircle cx='15.7' cy='30.0' r='0.6' fill='%23fff6e8' opacity='0.64'/%3E%3Ccircle cx='198.8' cy='34.6' r='1' fill='%23fff6e8' opacity='0.42'/%3E%3Ccircle cx='47.1' cy='8.5' r='0.8' fill='%23fff6e8' opacity='0.99'/%3E%3Ccircle cx='378.7' cy='23.8' r='1.2' fill='%23fff6e8' opacity='0.74'/%3E%3Ccircle cx='238.0' cy='27.9' r='1' fill='%23fff6e8' opacity='0.47'/%3E%3Ccircle cx='390.1' cy='3.7' r='1' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='11.6' cy='27.6' r='1.4' fill='%23fff6e8' opacity='0.67'/%3E%3Ccircle cx='478.6' cy='16.3' r='0.6' fill='%23fff6e8' opacity='0.68'/%3E%3Ccircle cx='74.5' cy='36.3' r='1' fill='%23fff6e8' opacity='0.44'/%3E%3Ccircle cx='471.0' cy='11.0' r='0.7' fill='%23fff6e8' opacity='0.71'/%3E%3Ccircle cx='346.3' cy='13.1' r='0.9' fill='%23fff6e8' opacity='0.9'/%3E%3Ccircle cx='392.4' cy='13.2' r='0.7' fill='%23fff6e8' opacity='0.71'/%3E%3Ccircle cx='303.2' cy='19.7' r='0.7' fill='%23fff6e8' opacity='0.55'/%3E%3Ccircle cx='182.4' cy='24.2' r='0.6' fill='%23fff6e8' opacity='0.83'/%3E%3Ccircle cx='143.9' cy='11.5' r='0.9' fill='%23fff6e8' opacity='0.77'/%3E%3Ccircle cx='481.4' cy='20.5' r='1' fill='%23fff6e8' opacity='0.69'/%3E%3Ccircle cx='164.0' cy='49.0' r='0.9' fill='%23fff6e8' opacity='0.37'/%3E%3Ccircle cx='430.9' cy='17.6' r='1' fill='%23fff6e8' opacity='0.53'/%3E%3Ccircle cx='368.5' cy='34.0' r='0.8' fill='%23fff6e8' opacity='0.61'/%3E%3Ccircle cx='293.3' cy='37.9' r='0.9' fill='%23fff6e8' opacity='0.51'/%3E%3Ccircle cx='12.9' cy='20.5' r='0.7' fill='%23fff6e8' opacity='0.81'/%3E%3Ccircle cx='511.7' cy='8.5' r='0.6' fill='%23fff6e8' opacity='0.87'/%3E%3Ccircle cx='340.6' cy='47.2' r='1.2' fill='%23fff6e8' opacity='0.36'/%3E%3Ccircle cx='428.4' cy='16.3' r='1.2' fill='%23fff6e8' opacity='0.52'/%3E%3Ccircle cx='245.5' cy='14.0' r='0.8' fill='%23fff6e8' opacity='0.88'/%3E%3Ccircle cx='280.6' cy='55.0' r='1.4' fill='%23fff6e8' opacity='0.29'/%3E%3Ccircle cx='441.4' cy='13.2' r='0.9' fill='%23fff6e8' opacity='0.96'/%3E%3Ccircle cx='375.6' cy='9.3' r='0.9' fill='%23fff6e8' opacity='0.66'/%3E%3Ccircle cx='461.4' cy='2.4' r='1' fill='%23fff6e8' opacity='0.9'/%3E%3Ccircle cx='457.2' cy='46.6' r='0.9' fill='%23fff6e8' opacity='0.4'/%3E%3Ccircle cx='510.8' cy='7.5' r='1.4' fill='%23fff6e8' opacity='0.97'/%3E%3Ccircle cx='333.6' cy='14.2' r='0.9' fill='%23fff6e8' opacity='0.96'/%3E%3Ccircle cx='508.2' cy='32.1' r='1.4' fill='%23fff6e8' opacity='0.73'/%3E%3Ccircle cx='136.2' cy='14.2' r='1' fill='%23fff6e8' opacity='0.57'/%3E%3C/svg%3E") repeat-x 0 0/520px 130px;-webkit-mask-image:radial-gradient(circle at calc(34% + 6.4px) 30px,transparent 21px,#000 24px);mask-image:radial-gradient(circle at calc(34% + 6.4px) 30px,transparent 21px,#000 24px)} /* a hole where the moon is: no star ever crosses it */
+.sky i{position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='730' height='130'%3E%3Ccircle cx='104.6' cy='25.2' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M101.1 25.2H108.1M104.6 21.7V28.7' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='378.4' cy='29.9' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M374.9 29.9H381.9M378.4 26.4V33.4' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='250.0' cy='35.7' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M246.5 35.7H253.5M250.0 32.2V39.2' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='363.8' cy='13.0' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M360.3 13.0H367.3M363.8 9.5V16.5' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='295.5' cy='13.3' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M292.0 13.3H299.0M295.5 9.8V16.8' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='462.9' cy='31.5' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M459.4 31.5H466.4M462.9 28.0V35.0' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='550.9' cy='11.6' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M547.4 11.6H554.4M550.9 8.1V15.1' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='156.4' cy='12.2' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M152.9 12.2H159.9M156.4 8.7V15.7' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='672.2' cy='11.9' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M668.7 11.9H675.7M672.2 8.4V15.4' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3C/svg%3E") repeat-x var(--sx,0px) top/730px 130px;animation:twinkle 3.8s ease-in-out infinite alternate}
+header::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='40' height='40' fill='white'/%3E%3Ccircle cx='26' cy='15' r='13' fill='black'/%3E%3C/mask%3E%3CradialGradient id='g'%3E%3Cstop offset='.45' stop-color='%23fff1d6' stop-opacity='.35'/%3E%3Cstop offset='1' stop-color='%23fff1d6' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%231d1b3e'/%3E%3Cstop offset='1' stop-color='%23302955'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='20' cy='20' r='12.6' fill='url%28%23s%29'/%3E%3Ccircle cx='20' cy='20' r='20' fill='url%28%23g%29'/%3E%3Ccircle cx='20' cy='20' r='12' fill='%23fbeccf' mask='url%28%23m%29'/%3E%3C/svg%3E") no-repeat 34% 10px/40px 40px}
+@keyframes twinkle{0%{opacity:1}55%{opacity:.85}100%{opacity:.15}}
+@media(prefers-reduced-motion:reduce){.sky i{animation:none}.row{transition:none}}
+.row .rule{visibility:hidden}
+.bar{display:flex;align-items:flex-end;gap:24px;max-width:1240px;margin-inline:auto;padding:12px max(5vw,16px) 0}
+.logo{flex:none;padding-bottom:30px}
+.logo img{height:30px;width:auto}
+.links{position:relative;flex:1;overflow:clip;-webkit-mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent)}
+.row{position:relative;display:flex;width:max-content;padding-bottom:60px;transition:transform 1.8s cubic-bezier(.5,0,.25,1)}
+.dusts{position:absolute;left:0;bottom:0;width:0;height:0}
+.row a{display:block;padding:12px 16px 8px;font-size:18px;font-weight:400;text-decoration:none;color:var(--grey);transition:color .2s}
+.row a{color:#cfc8de}.row a:hover,.row a.on{color:#fff}
+.row .rule{position:absolute;left:0;right:0;bottom:0}
+.mam{position:absolute;left:calc(50% - 42px);bottom:4px;width:84px;height:55.5px;pointer-events:none;will-change:transform}
+.mam svg{width:100%;height:100%;overflow:visible}
+.mam.right svg{transform:scaleX(-1)}
+.mam #bod,.mam .near path,.mam #fringe,.mam #head{fill:var(--stone)}
+.mam #trunk path{fill:none;stroke:var(--stone);stroke-linecap:round;stroke-linejoin:round}
+.mam .tk1{stroke-width:84}.mam .tk2{stroke-width:56}.mam .tk3{stroke-width:36}
+
+.mam #eye{fill:#d4251a}
+.mam #tusk path{fill:#efe6d2}
+.mam .far path{fill:#3d3d3b}
+.dust{position:absolute;bottom:4px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#8d8c86;pointer-events:none;animation:dust 1.1s cubic-bezier(.15,.7,.3,1) forwards}
+@keyframes dust{0%{opacity:.55;transform:translate(0,0) scale(.5)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(2.4)}}
+
+/* ---------- hero: cave wall ---------- */
+.hero{position:relative;overflow:hidden;background:#161616;color:var(--chalk)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:clamp(440px,72vh,700px);padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.hero .word{width:min(100%,520px);filter:invert(1)}
+.hero p{font-size:20px;font-weight:300;margin:24px 0 28px}
+.hero .stone{width:100%;max-width:620px;justify-self:end;filter:drop-shadow(0 28px 28px #000c)}
+.hero p{text-shadow:0 1px 0 #0007;text-wrap:balance}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .stone{order:-1;justify-self:center;max-width:420px}}
+
+/* ---------- releases ---------- */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:36px}
+.cover{aspect-ratio:1;background:var(--stone);display:grid;place-items:center;padding:12%;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:contain}
+.cover.art{padding:0}.cover.art img{object-fit:cover}
+.feat .cover{box-shadow:12px 12px 0 #e4e4e1}
+.embed{position:relative;border:1px solid #dcdcd8;padding:20px;margin:20px 0;color:var(--grey);min-height:120px}
+.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.embed.on{height:340px;padding:0}
+.embed.tl{min-height:0;color:var(--stone);padding:8px 20px 20px}
+.tl ol{list-style:none;margin:0 0 16px;padding:0;counter-reset:t}
+.tl li{display:flex;gap:12px;padding:11px 0 8px;border-bottom:1px solid #ececea;counter-increment:t}
+.tl li::before{content:counter(t);width:1.5em;color:var(--grey)}
+.tl li span{flex:1}.tl li time{color:var(--grey);font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:3px 16px 0;border:1.5px solid #c9c9c5;border-radius:999px;text-decoration:none;font-size:15px}
+.chips a:hover{border-color:var(--ochre);color:var(--ochre)}
+.grid{margin-top:clamp(48px,6vw,80px);padding-top:clamp(8px,2vw,16px);border-top:1px solid #dcdcd8}
+.grid .feat{align-items:start}
+.story p{margin:12px 0 0;max-width:60ch}
+.credits{margin-top:18px}
+.credits summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;font-weight:600}
+.credits summary::-webkit-details-marker{display:none}
+.credits summary::after{content:"+";margin-left:8px;font-weight:300;font-size:20px}
+.credits[open] summary::after{content:"–"}
+.credits p{margin:4px 0 0;color:var(--grey);font-size:15px;line-height:1.7}
+
+.meta{color:var(--grey);font-size:15px;margin:4px 0 0}
+@media(max-width:640px){.feat{grid-template-columns:minmax(0,1fr)}.logo img{height:22px}}
+
+/* ---------- compilations ---------- */
+.comps{margin-top:28px}
+.comp{display:grid;grid-template-columns:90px minmax(0,1fr) auto;gap:16px;align-items:center;padding:20px 0}
+.comp+.comp{border-top:1px solid #3a3a3a}
+.comp img{width:90px;height:90px;object-fit:cover}
+.comp time{display:block;font-size:15px;color:#a3a3a0}
+.comp b{display:block;font-size:22px;font-weight:600}
+.comp span{color:#a3a3a0}
+@media(max-width:600px){.comp{grid-template-columns:72px minmax(0,1fr)}.comp img{width:72px;height:72px}.comp .btn{grid-column:2;justify-self:start}}
+
+/* ---------- listen + follow tiles ---------- */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:32px}
+.tiles a{display:flex;justify-content:space-between;align-items:center;min-height:84px;padding:20px 24px 16px;border:2px solid currentColor;border-radius:26px 38px 28px 42px/38px 26px 42px 28px;text-decoration:none;font-size:22px;font-weight:600}
+.tiles a::after{content:"→";font-weight:300}
+.tiles .nm{display:flex;align-items:center;gap:14px;white-space:nowrap}
+.tiles a{gap:16px}
+.tiles .ico{flex:none;width:26px;height:26px;fill:currentColor;margin-top:-3px}
+.tiles a:hover{color:var(--ochre)}
+.tiles a.soon{opacity:.45;pointer-events:none;font-weight:400}
+.tiles a.soon::after{content:"soon";font-size:14px}
+.lead{font-size:19px;font-weight:300;margin:12px 0 0}
+
+/* ---------- about ---------- */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,64px)}
+.about p{font-size:19px;font-weight:300}
+@media(max-width:700px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- footer ---------- */
+footer{padding:36px max(5vw,16px) 28px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer img{height:22px;width:auto;margin-right:auto}
+footer a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:600}
+footer a:hover{color:var(--ochre)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mam,.mam *{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sky" aria-hidden="true"><i></i></div>
+  <div class="bar">
+    <a class="logo" href="#top"><img src="wordmark.png" alt="Mammuten" width="1000" height="180"></a>
+    <nav class="links" aria-label="Main">
+      <div class="row">
+        <a href="#about">About</a>
+        <a href="#releases">Releases</a>
+        <a href="#compilations">Compilations</a>
+        <a href="#listen">Listen</a>
+        <a href="#follow">Follow</a>
+        <div class="rule" aria-hidden="true"></div>
+      </div>
+      <div class="dusts" aria-hidden="true"></div>
+        <div class="mam right" aria-hidden="true">
+          <!-- traced from the Mammuten logo; faces left like the logo -->
+          <svg viewBox="-20 -10 981 648">
+            <!-- the gap around the trunk is cut out of the body, so the sky shows through -->
+            <mask id="tgap" maskUnits="userSpaceOnUse" x="-300" y="-300" width="1600" height="1300"><rect x="-300" y="-300" width="1600" height="1300" fill="#fff"/><path id="gapm" d="M146 340C120 388 106 440 102 466C96 496 84 512 64 510" fill="none" stroke="#000" stroke-width="74" stroke-linecap="round" stroke-linejoin="round"/></mask>
+            <g mask="url(#tgap)">
+            <g class="far"><path id="lf2" d="M170 395C 164 470 192 515 194 555C 196 592 180 612 190 627Q 268 641 346 627C 354 610 340 590 342 556C 344 515 378 468 374 395Z"/><path id="lr2" d="M716 395C706 470 744 520 746 562C748 597 736 614 746 627Q816 641 884 627C892 610 874 592 876 560C880 520 916 470 908 395Z"/></g>
+            <clipPath id="chest"><path d="M-20 -10H961V662H200C178 560 160 480 162 420C164 370 180 336 214 310H-20Z"/></clipPath>
+            <g id="tusk"><g transform="translate(-20,-10) translate(0,360) scale(0.1,-0.1)"><path d="M1424 3039 c-21 -17 -68 -47 -104 -66 -242 -132 -324 -196 -410 -323 -59 -86 -135 -250 -158 -340 -11 -42 -28 -93 -37 -115 -27 -62 -34 -269 -10 -295 18 -20 18 -20 42 2 13 12 23 25 23 29 0 30 71 182 117 250 179 267 387 458 649 595 139 73 149 81 129 104 -10 11 -31 18 -57 18 -54 1 -94 38 -102 97 -11 70 -34 82 -82 44z"/><path d="M1667 2652 c-16 -18 -16 -20 1 -35 18 -16 20 -16 35 1 16 18 16 20 -1 35 -18 16 -20 16 -35 -1z"/><path d="M593 2485 c-12 -9 -56 -80 -97 -158 -168 -321 -214 -576 -164 -922 5 -38 11 -80 12 -92 8 -71 56 -56 63 19 8 97 113 135 189 68 34 -29 37 -30 54 -15 18 16 17 19 -6 87 -104 306 -108 588 -12 887 l30 94 -24 23 c-22 22 -25 23 -45 9z"/><path d="M1467 2452 c-16 -18 -16 -20 1 -35 18 -16 20 -16 35 1 16 18 16 20 -1 35 -18 16 -20 16 -35 -1z"/><path d="M2127 2402 c-16 -18 -16 -20 1 -35 18 -16 20 -16 35 1 16 18 16 20 -1 35 -18 16 -20 16 -35 -1z"/><path d="M1175 2362 c-39 -24 -99 -103 -174 -229 -132 -223 -191 -372 -217 -547 -9 -54 -26 -138 -38 -187 -22 -85 -22 -89 -5 -105 10 -9 23 -13 29 -9 6 4 31 7 57 7 40 0 51 -5 87 -41 40 -39 43 -41 58 -24 15 16 15 24 3 71 -43 165 -43 258 -1 430 51 206 129 389 216 507 60 82 67 101 44 126 -21 23 -22 23 -59 1z"/><path d="M1936 1879 c-36 -39 -37 -42 -20 -60 21 -23 48 -10 77 38 16 29 16 31 -2 47 -17 16 -20 14 -55 -25z"/><path d="M1047 1692 c-16 -18 -16 -20 1 -35 18 -16 20 -16 35 1 16 18 16 20 -1 35 -18 16 -20 16 -35 -1z"/><path d="M1808 1653 c-25 -30 -28 -50 -8 -68 17 -15 19 -14 39 11 26 33 26 37 3 58 -18 15 -20 15 -34 -1z"/><path d="M1918 1513 c-17 -21 -27 -47 -98 -269 -28 -89 -62 -176 -75 -194 -23 -31 -24 -35 -9 -52 9 -9 21 -15 26 -12 5 3 29 6 54 6 52 0 104 -39 104 -77 0 -12 8 -29 18 -39 18 -15 20 -15 36 3 27 30 20 599 -8 630 -23 26 -29 26 -48 4z"/><path d="M1107 1202 c-15 -17 -15 -20 3 -50 21 -33 78 -75 92 -66 4 3 16 0 27 -5 28 -15 59 20 35 39 -8 8 -24 14 -35 15 -11 1 -39 21 -63 44 -41 40 -43 41 -59 23z"/><path d="M1526 1151 c-21 -17 -43 -28 -50 -25 -7 3 -20 -4 -29 -14 -16 -18 -16 -20 2 -36 11 -10 25 -15 30 -11 6 3 21 8 32 10 59 11 99 63 70 89 -17 15 -20 14 -55 -13z"/><path d="M655 880 c-16 -18 -16 -20 10 -45 25 -26 27 -26 45 -10 15 13 17 22 9 36 -17 33 -44 41 -64 19z"/><path d="M1930 644 c-8 -8 -15 -25 -15 -36 -2 -26 -70 -89 -88 -82 -7 2 -21 -4 -30 -14 -16 -18 -16 -20 2 -36 11 -10 25 -15 30 -11 6 3 21 8 32 10 46 9 118 83 103 107 -3 4 0 16 5 27 15 28 -20 59 -39 35z"/><path d="M1176 521 c-21 -23 -20 -44 2 -64 39 -36 95 0 66 41 -25 36 -49 44 -68 23z"/><path d="M1316 462 c-15 -18 -15 -20 4 -37 19 -17 21 -17 40 0 19 17 19 19 4 37 -10 10 -20 18 -24 18 -4 0 -14 -8 -24 -18z"/><path d="M1817 442 c-16 -18 -16 -20 1 -35 18 -16 20 -16 35 1 16 18 16 20 -1 35 -18 16 -20 16 -35 -1z"/><path d="M1878 414 c-15 -16 -13 -21 40 -80 54 -61 59 -64 103 -64 63 0 84 24 75 82 -11 68 -26 78 -120 78 -63 0 -86 -4 -98 -16z"/></g></g><g id="bod" clip-path="url(#chest)"><g transform="translate(0,610) scale(1,-1)"><path d="M466 608 c-7 -4 -24 -10 -37 -13 -5 -2 -14 -5 -19 -7 -13 -5 -18 -4 -31 0 -6 3 -12 5 -13 5 -2 1 -12 2 -22 2 -18 1 -20 1 -29 4 -12 4 -17 4 -29 0 -5 -2 -13 -4 -17 -5 -36 -9 -68 -50 -74 -92 -1 -8 -3 -13 -9 -29 -2 -5 -5 -13 -7 -19 -2 -8 -3 -10 -4 -10 -2 0 -4 -3 -5 -5 -2 -2 -4 -5 -5 -6 -1 -2 -2 -4 -2 -6 0 -5 -1 -7 -5 -11 -2 -2 -17 -32 -21 -41 -2 -5 -9 -7 -28 -5 -14 1 -16 3 -21 23 -5 22 -4 34 7 57 3 5 6 12 7 14 1 2 3 6 4 8 2 1 4 5 5 7 0 2 3 6 4 8 2 1 6 6 9 10 2 4 5 7 5 7 2 0 15 12 17 16 1 3 4 5 9 8 3 2 8 5 10 7 3 3 6 6 8 7 14 9 1 19 -15 11 -43 -21 -48 -24 -68 -44 -14 -14 -29 -35 -33 -47 -4 -11 -4 -12 -5 -10 -1 3 0 23 2 26 1 2 2 5 3 7 3 17 14 38 24 48 9 9 12 11 33 22 12 7 14 9 14 12 -1 4 -4 5 -10 4 -3 -1 -5 -1 -8 0 -3 1 -4 1 -14 -2 -6 -2 -13 -4 -14 -5 -6 -1 -23 -11 -27 -15 -3 -3 -6 -5 -8 -6 -3 -2 -4 -4 -14 -17 -3 -4 -6 -8 -8 -10 -5 -7 -11 -17 -13 -22 -2 -7 -3 -10 -8 -23 -7 -19 -6 -88 1 -96 1 -1 2 -4 2 -7 2 -5 6 -10 16 -23 8 -8 10 -10 24 -18 3 -1 11 -7 19 -12 15 -10 15 -10 22 -11 12 -1 16 8 5 12 -2 1 -6 4 -10 7 -11 8 -13 9 -24 15 -6 4 -11 7 -12 9 0 1 -4 3 -7 5 -2 2 -6 5 -7 7 -1 1 -3 4 -5 7 -1 2 -4 6 -5 10 -1 3 -3 7 -4 8 -3 7 -6 46 -4 57 1 2 1 7 2 11 2 11 11 35 16 41 1 2 3 5 4 8 4 8 8 7 4 -2 -11 -33 -11 -57 1 -94 5 -16 9 -20 13 -14 2 3 7 26 7 32 0 2 1 6 2 8 0 2 2 6 3 10 6 17 28 54 34 54 2 0 0 -6 -4 -9 -5 -5 -19 -36 -21 -46 -1 -6 -3 -13 -4 -16 -3 -12 1 -36 9 -54 6 -12 6 -12 19 -13 6 0 12 -1 15 -1 3 -1 5 -1 9 0 2 0 9 1 15 2 19 1 18 0 29 35 8 26 8 27 8 -26 -1 -62 2 -57 -30 -58 -20 -1 -25 -2 -30 -4 -3 -1 -3 -1 3 -7 9 -8 9 -10 6 -34 -7 -48 -7 -79 1 -120 0 -4 0 -4 136 -4 l135 1 7 10 c14 22 33 29 49 16 6 -5 10 -8 21 -11 4 -1 11 -4 15 -6 22 -11 11 -10 217 -10 l187 0 0 17 c0 18 0 23 8 50 5 20 8 34 9 50 2 19 3 22 14 28 9 5 10 7 5 16 -5 10 -9 13 -20 19 -20 10 -23 14 -23 29 -1 13 -1 14 -11 21 -5 4 -9 7 -12 12 -6 9 -9 12 -15 15 -8 4 -10 6 -15 16 -10 14 -32 30 -49 34 -9 2 -13 4 -18 13 -11 17 -47 53 -58 59 -5 2 -8 5 -11 8 -12 14 -21 21 -33 25 -9 2 -11 3 -19 10 -10 9 -15 11 -23 11 -10 0 -13 1 -22 11 -9 8 -14 11 -38 19 -13 5 -18 5 -43 4 -4 0 -9 0 -10 1 -7 2 -38 2 -43 0z"/></g></g>
+            <g class="near"><path id="lf1" d="M170 395C 164 470 192 515 194 555C 196 592 180 612 190 627Q 268 641 346 627C 354 610 340 590 342 556C 344 515 378 468 374 395Z"/><path id="lr1" d="M716 395C706 470 744 520 746 562C748 597 736 614 746 627Q816 641 884 627C892 610 874 592 876 560C880 520 916 470 908 395Z"/></g>
+            <path id="fringe" d="M160 400L160 470C300 520 700 520 905 470L905 400C700 440 300 440 160 400ZM147 320C147 354 148 376 156 388C162 367 193 348 193 320ZM144 344C144 378 145 400 153 412C159 392 190 373 190 344ZM141 368C141 401 142 423 150 435C156 415 187 396 187 368ZM138 392C138 413 139 427 147 435C153 422 184 410 184 392ZM135 416C135 445 136 463 144 474C150 456 181 440 181 416ZM132 440C132 466 133 483 141 493C147 477 178 462 178 440ZM129 464C129 492 130 510 138 520C144 503 175 487 175 464ZM127 430C127 465 159 487 167 499C173 478 173 459 173 430ZM148 432C148 470 182 494 191 507C197 485 198 464 198 432ZM179 436C179 493 218 529 228 549C234 515 233 484 233 436ZM209 439C209 490 243 522 254 540C261 510 267 482 267 439ZM248 442C248 488 279 518 287 534C292 507 290 481 290 442ZM275 445C275 490 304 519 314 535C321 508 330 483 330 445ZM305 447C305 488 330 514 338 529C343 505 350 482 350 447ZM325 449C325 486 366 509 376 522C383 500 379 480 379 449ZM356 451C356 493 394 519 403 534C408 509 403 486 403 451ZM381 453C381 492 424 517 434 531C441 508 438 486 438 453ZM409 454C409 482 453 500 463 510C469 494 463 478 463 454ZM441 455C441 502 478 532 485 549C490 521 481 494 481 455ZM462 456C462 490 501 512 513 525C520 504 525 485 525 456ZM499 456C499 487 535 507 547 518C554 500 563 482 563 456ZM534 456C534 477 575 491 583 498C589 485 579 474 579 456ZM571 455C571 492 604 515 612 528C617 506 615 486 615 455ZM597 454C597 478 634 493 645 501C652 487 659 474 659 454ZM625 453C625 486 666 507 677 519C685 499 686 481 686 453ZM657 451C657 481 687 501 697 512C704 493 712 476 712 451ZM685 449C685 491 721 518 730 533C737 508 738 484 738 449ZM722 446C722 484 757 508 765 522C771 499 770 478 770 446ZM760 443C760 483 793 508 800 523C805 499 802 477 802 443ZM786 440C786 480 820 505 829 519C835 496 837 473 837 440ZM816 437C816 473 845 496 856 509C863 487 874 467 874 437ZM858 433C858 472 890 497 898 511C903 488 903 466 903 433ZM884 430C884 467 922 491 931 505C937 482 935 461 935 430ZM135 446C135 470 176 485 185 494C191 479 183 466 183 446ZM154 448C154 493 194 522 203 538C209 511 206 486 206 448ZM184 451C184 492 214 518 223 533C229 508 232 485 232 451ZM207 454C207 500 239 530 248 546C254 518 256 493 256 454ZM238 457C238 495 267 520 275 534C281 511 284 489 284 457ZM252 459C252 493 289 515 300 527C307 507 312 487 312 459ZM278 460C278 512 319 546 328 564C334 533 328 504 328 460ZM294 462C294 507 335 535 347 552C354 525 358 500 358 462ZM322 464C322 508 348 536 357 552C363 525 370 501 370 464ZM352 466C352 498 389 519 398 531C404 511 401 493 401 466ZM372 467C372 484 401 494 411 500C418 490 427 481 427 467ZM404 469C404 508 433 532 443 546C449 523 459 501 459 469ZM434 470C434 492 475 507 484 515C491 501 488 489 488 470ZM467 471C467 495 493 511 502 520C507 505 515 491 515 471ZM488 471C488 512 524 538 532 553C538 528 536 505 536 471ZM514 471C514 500 550 518 559 528C565 511 562 495 562 471ZM537 471C537 500 584 520 595 530C602 512 598 496 598 471ZM570 470C570 487 614 498 624 504C631 494 629 484 629 470ZM591 469C591 491 628 504 638 512C645 499 649 487 649 469ZM617 468C617 501 657 522 666 534C672 515 667 496 667 468ZM645 467C645 488 682 502 690 510C696 497 693 485 693 467ZM667 465C667 483 712 494 722 501C728 490 721 480 721 465ZM693 463C693 504 737 531 747 545C754 521 748 498 748 463ZM732 461C732 502 770 529 778 544C783 519 774 496 774 461ZM753 459C753 505 796 535 805 551C811 523 802 497 802 459ZM783 456C783 498 810 525 818 540C824 515 830 491 830 456ZM808 453C808 485 844 506 853 517C859 498 860 480 860 453ZM833 451C833 483 868 503 876 515C881 496 877 478 877 451ZM851 448C851 489 888 515 897 530C904 506 906 483 906 448ZM878 446C878 483 906 506 914 519C920 497 924 477 924 446ZM144 460C144 494 187 516 195 528C201 508 192 489 192 460ZM154 462C154 499 185 523 196 536C203 514 216 493 216 462ZM187 464C187 504 228 529 235 543C240 519 230 497 230 464ZM215 467C215 495 238 514 246 524C251 507 257 491 257 467ZM234 470C234 506 270 529 279 542C286 520 289 500 289 470ZM253 471C253 506 296 528 306 540C313 520 308 500 308 471ZM279 473C279 510 316 533 324 546C329 524 320 504 320 473ZM296 475C296 519 338 547 345 563C351 536 340 512 340 475ZM308 476C308 513 344 537 354 551C360 528 361 507 361 476ZM335 478C335 528 371 561 379 579C385 549 384 520 384 478ZM352 479C352 502 381 517 391 525C399 511 412 498 412 479ZM372 480C372 500 403 513 414 520C421 508 432 497 432 480ZM400 482C400 513 445 533 455 545C461 526 454 508 454 482ZM421 483C421 499 458 510 469 516C476 506 480 497 480 483ZM443 483C443 502 487 514 498 521C505 509 502 499 502 483ZM464 484C464 502 509 515 519 521C526 510 521 499 521 484ZM495 484C495 497 522 505 531 509C537 502 543 495 543 484ZM520 484C520 508 546 523 554 532C559 517 562 504 562 484ZM540 484C540 506 573 521 580 529C586 515 583 503 583 484ZM549 483C549 495 593 502 604 506C612 500 613 493 613 483ZM578 483C578 496 618 504 628 509C635 501 633 494 633 483ZM603 482C603 494 641 501 649 505C655 498 650 492 650 482ZM627 481C627 502 657 516 665 523C670 511 669 499 669 481ZM642 480C642 501 675 515 686 522C692 510 698 498 698 480ZM663 478C663 491 692 500 703 505C711 497 726 489 726 478ZM699 476C699 513 736 537 743 551C748 528 742 508 742 476ZM714 474C714 509 755 532 766 545C774 524 777 504 777 474ZM746 472C746 501 781 519 791 530C797 512 799 496 799 472ZM772 469C772 505 816 527 826 540C833 519 827 499 827 469ZM795 467C795 504 826 527 835 541C841 519 845 498 845 467ZM815 466C815 493 839 510 848 520C854 504 862 488 862 466ZM831 463C831 495 871 515 881 526C888 508 889 490 889 463ZM863 461C863 505 905 533 914 549C919 523 909 498 909 461ZM886 458C886 497 920 521 928 535C933 512 928 491 928 458ZM879 310C879 334 910 350 918 358C923 344 921 330 921 310ZM881 334C881 369 912 391 920 404C925 383 923 363 923 334ZM883 358C883 394 914 416 922 429C927 408 925 388 925 358ZM885 382C885 413 916 433 924 444C929 425 927 408 927 382ZM887 406C887 442 918 465 926 477C931 456 929 436 929 406ZM889 430C889 466 920 489 928 501C933 480 931 460 931 430ZM891 454C891 476 922 491 930 499C935 485 933 473 933 454Z"/>
+            <path id="head" d="M335 18C275 8 218 48 207 118C201 160 194 196 186 230C182 262 184 300 190 344L300 350L300 18Z"/>
+            </g>
+            <g id="trunk"><path class="tk1" d="M196 236C170 282 146 326 130 368"/><path class="tk2" d="M190 250C150 320 116 392 102 452"/><path class="tk3" d="M103 446C97 486 86 512 64 510"/></g>
+            <circle id="eye" cx="240" cy="150" r="17"/>
+          </svg>
+        </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="about">
+    <div class="wrap">
+      <div>
+        <img class="word" src="wordmark.png" alt="Mammuten" width="1000" height="180">
+        <p>Mythological, apocalyptic, progressive desert rock.<br>Based in Thessaloniki,&nbsp;GR, Kiruna,&nbsp;SE and Glasgow,&nbsp;UK.</p>
+        <div class="cta">
+          <a class="btn" href="#releases">Listen to the albums</a>
+          <a class="btn ghost" href="#follow">Follow us</a>
+          <a class="btn ghost" href="mailto:mammutenband@gmail.com">Contact us</a>
+        </div>
+      </div>
+      <img class="stone" src="stone.webp" alt="" width="1000" height="748">
+    </div>
+  </section>
+
+  <section class="band" id="releases">
+    <div class="wrap">
+      <h2>Releases</h2>
+      <div class="feat">
+        <div class="cover" id="f-cover"><img src="emblem.png" alt=""></div>
+        <div>
+          <p class="note">Latest release</p>
+          <h3 id="f-title"></h3>
+          <p class="meta" id="f-meta"></p>
+          <div class="story" id="f-story"></div>
+          <div class="embed" id="f-embed"></div>
+          <div class="chips" id="f-links"></div>
+          <div id="f-credits"></div>
+        </div>
+      </div>
+      <div class="grid" id="older"></div>
+      
+    </div>
+  </section>
+
+  <section class="band dark" id="compilations">
+    <div class="wrap">
+      <h2>Compilations</h2>
+      <p class="lead">Our tracks also appear on these Weedian compilations of the Greek heavy scene.</p>
+      <div class="comps" id="comps"></div>
+      
+    </div>
+  </section>
+
+  <section class="band" id="listen">
+    <div class="wrap">
+      <h2>Listen</h2>
+      <p class="lead">Buy on Bandcamp, or stream all our albums wherever you listen.</p>
+      <div class="tiles" id="stream"></div>
+    </div>
+  </section>
+
+  <section class="band dark" id="follow">
+    <div class="wrap">
+      <h2>Follow</h2>
+      <div class="tiles" id="social"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" id="foot">
+    <img src="wordmark.png" alt="Mammuten" width="1000" height="180">
+  </div>
+</footer>
+
+<script>
+{
+  // =====================================================================
+  //  EDIT YOUR LINKS HERE. Leave a link as '' and it shows as "soon"
+  //  (or is hidden on a release).
+  // =====================================================================
+  const SOCIAL = {
+    Instagram: 'https://www.instagram.com/mammutenband',
+    Facebook: 'https://www.facebook.com/mammutenband',
+    TikTok: 'https://www.tiktok.com/@mammuten5',
+    YouTube: 'https://www.youtube.com/@mammuten',
+    Email: 'mailto:mammutenband@gmail.com',
+  };
+  // your artist pages on each streaming service
+  const STREAMING = {
+    Bandcamp: 'https://mammutenband.bandcamp.com',
+    Spotify: 'https://open.spotify.com/artist/4e7tAk8xmL9PTpRovsw44f',
+    'Apple Music': 'https://music.apple.com/us/artist/mammuten/1269295496',
+    'YouTube Music': 'https://music.youtube.com/channel/UCKAOYOpyW_VS_sgOcw4q0Lw',
+    Tidal: 'https://tidal.com/artist/mammuten/9007009',
+    Deezer: 'https://www.deezer.com/artist/12979913',
+    'Amazon Music': 'https://music.amazon.com/artists/B074ND79Q9/mammuten',
+  };
+  // newest first. bandcampId = the album id used by Bandcamp's embed player (first release only)
+  const RELEASES = [
+    {title: 'Prophet of Disaster', year: 2019, kind: 'Album', tracks: 6, cover: 'covers/prophet-of-disaster.jpg', bandcampId: '2662622481',
+     // story and credits copied from the Bandcamp album page
+     about: ["When the voice trying to warn them that disaster was imminent goes unheard, the Hex takes over and mankind is decimated. But hope is still here. Or is all lost?"],
+     credits: ["Produced by Mammuten; mixed & mastered by Thodoris Anastasiadis", "", "Thodoris - drums", "Rachael - vocals", "Makis - bass", "Nikos - bass", "Sissy - guitars", "", "Album Art: Mike Katoglou, Stefanos Goutsios", "Logos: Thanasis Manavis", "Special Thanks to: Georgios Tsirvoulis, Foteini Kyriakopoulou, Katerina Ananiadi"],
+     tracklist: [['Augury: Premonition Pt. 1', '9:18'], ['The Hex: Premonition Pt. 2', '15:19'], ['Disenchantment', '5:36'],
+                 ['The Vacillant', '9:43'], ['The Redeemer', '7:12'], ['Refuge of Impiety', '6:31']],
+     links: {Bandcamp: 'https://mammutenband.bandcamp.com/album/prophet-of-disaster', Spotify: 'https://open.spotify.com/album/0AouHfc9s5lWJ2CUBIpVdZ',
+             'Apple Music': 'https://music.apple.com/us/album/prophet-of-disaster/1482458420', Tidal: 'https://tidal.com/browse/album/119423548',
+             Deezer: 'https://www.deezer.com/album/113716352', 'Amazon Music': 'https://music.amazon.com/albums/B07Z42H26J'}},
+    {title: 'Electric Vengeance', year: 2017, kind: 'EP', tracks: 4, cover: 'covers/electric-vengeance.jpg',
+     about: ["Mankind faces exctinction. The alien Hecto's race have invaded Earth and subdued its population. Those left alive have been forced into slavery by their new alien masters, while the last pockets of resistance have fled underground to fight an all but lost war. But there is still hope...", "Through their first contact with extra-terrestrial beings, humans have learned of the space deity Manudd; an all-powerful being that keeps order and peace in the Cosmos. Their only hope is to reach out to this alien space goddess and beg for deliverance.", "Travelling through space and time, the emissaries from Earth reach Manudd and ask for her assistance in defeating Hecto.", "Manudd agrees to help and travels back to Earth with them. The final battle begins, as the humans, being led by the Queen atop her robotic mammoth, fight for their survival and position in the Universe."],
+     credits: ["Produced, mixed & mastered by Mammuten & Thanos Smyrlis", "", "Rachael - vocals", "Sissy - guitars", "Makis - bass", "Nikos - bass", "Gerasimos - drums", "", "Album Art: Harry Batten", "Logos: Thanasis Manavis", "Special Thanks to: Mallory Carlu, Giorgos Kontouris, Foteini Kyriakopoulou, Georgios Tsirvoulis"],
+     links: {Bandcamp: 'https://mammutenband.bandcamp.com/album/electric-vengeance', Spotify: 'https://open.spotify.com/album/7kOuFHWLiRpuCDWCavxqUw',
+             'Apple Music': 'https://music.apple.com/us/album/electric-vengeance-ep/1269295491', Tidal: 'https://tidal.com/browse/album/77212267',
+             Deezer: 'https://www.deezer.com/album/46058652', 'Amazon Music': 'https://music.amazon.com/albums/B074NDL48P'}},
+  ];
+  const COMPILATIONS = [
+    {title: 'Trip to Greece II', year: 2025, track: 'Disenchantment', label: 'Weedian', cover: 'covers/trip-to-greece-2.jpg',
+     url: 'https://weedian420.bandcamp.com/album/trip-to-greece-ft-90-bands'},
+    {title: 'Trip to Greece', year: 2021, track: 'The Bane of Man', label: 'Weedian', cover: 'covers/trip-to-greece.jpg',
+     url: 'https://weedian420.bandcamp.com/album/trip-to-greece'},
+  ];
+  // =====================================================================
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const ext = 'target="_blank" rel="noopener"';
+  const tgt = u => u.startsWith('mailto:') ? '' : ext; // email opens the mail app, not a new tab
+  const chips = links => Object.entries(links).filter(([, u]) => u)
+    .map(([n, u]) => `<a href="${esc(u)}" ${ext}>${esc(n)}</a>`).join('');
+  const cover = r => r.cover
+    ? `<div class="cover art"><img src="${esc(r.cover)}" alt="${esc(r.title)} cover" loading="lazy"></div>`
+    : `<div class="cover"><img src="emblem.png" alt=""></div>`;
+  // brand marks from Simple Icons (CC0), drawn in the text colour
+  const ICONS = {"Email": "M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v.4l10 6.3 10-6.3V6zm20 2.8-9.47 5.97a1 1 0 0 1-1.06 0L2 8.8V18h20z", "Bandcamp": "M0 18.75l7.437-13.5H24l-7.438 13.5H0z", "Spotify": "M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z", "Apple Music": "M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z", "YouTube Music": "M12 0C5.376 0 0 5.376 0 12s5.376 12 12 12 12-5.376 12-12S18.624 0 12 0zm0 19.104c-3.924 0-7.104-3.18-7.104-7.104S8.076 4.896 12 4.896s7.104 3.18 7.104 7.104-3.18 7.104-7.104 7.104zm0-13.332c-3.432 0-6.228 2.796-6.228 6.228S8.568 18.228 12 18.228s6.228-2.796 6.228-6.228S15.432 5.772 12 5.772zM9.684 15.54V8.46L15.816 12l-6.132 3.54z", "Tidal": "M12.012 3.992L8.008 7.996 4.004 3.992 0 7.996 4.004 12l4.004-4.004L12.012 12l-4.004 4.004 4.004 4.004 4.004-4.004L12.012 12l4.004-4.004-4.004-4.004zM16.042 7.996l3.979-3.979L24 7.996l-3.979 3.979z", "Deezer": "M.693 10.024c.381 0 .693-1.256.693-2.807 0-1.55-.312-2.807-.693-2.807C.312 4.41 0 5.666 0 7.217s.312 2.808.693 2.808ZM21.038 1.56c-.364 0-.684.805-.91 2.096C19.765 1.446 19.184 0 18.526 0c-.78 0-1.464 2.036-1.784 5-.312-2.158-.788-3.536-1.325-3.536-.745 0-1.386 2.704-1.62 6.472-.442-1.932-1.083-3.145-1.793-3.145s-1.35 1.213-1.793 3.145c-.242-3.76-.874-6.463-1.628-6.463-.537 0-1.013 1.378-1.325 3.535C6.938 2.036 6.262 0 5.474 0c-.658 0-1.247 1.447-1.602 3.665-.217-1.291-.546-2.105-.91-2.105-.675 0-1.221 2.807-1.221 6.272 0 3.466.546 6.273 1.221 6.273.277 0 .537-.476.736-1.273.32 2.928.996 4.938 1.776 4.938.606 0 1.143-1.204 1.507-3.11.251 3.622.875 6.195 1.602 6.195.46 0 .875-1.023 1.187-2.677C10.142 21.6 11 24 12.004 24c1.005 0 1.863-2.4 2.235-5.822.312 1.654.727 2.677 1.186 2.677.728 0 1.352-2.573 1.603-6.195.364 1.906.9 3.11 1.507 3.11.78 0 1.455-2.01 1.775-4.938.208.797.46 1.273.737 1.273.675 0 1.22-2.807 1.22-6.273-.008-3.457-.553-6.272-1.23-6.272ZM23.307 10.024c.381 0 .693-1.256.693-2.807 0-1.55-.312-2.807-.693-2.807-.381 0-.693 1.256-.693 2.807s.312 2.808.693 2.808Z", "Amazon Music": "M14.8454 9.4083c-1.3907 1.0194-3.405 1.563-5.1424 1.563a9.333 9.333 0 0 1-6.2768-2.3835c-.1313-.117-.0143-.277.1415-.1846a12.693 12.693 0 0 0 6.285 1.6574c1.5384 0 3.2348-.318 4.7917-.9764.2359-.0985.4328.1538.203.324h-.002zm.5784-.6564c-.1784-.2257-1.1753-.1087-1.6225-.0554-.1374.0164-.158-.1026-.0349-.1867.796-.5558 2.0984-.3958 2.2502-.2092.1539.1867-.041 1.4872-.7856 2.1087-.1149.0964-.2236.0451-.1723-.082.1682-.4165.5436-1.3498.3651-1.5754zm-1.5917-4.1702v-.5394c0-.082.0615-.1375.1374-.1375h2.4348c.078 0 .1395.0554.1395.1354v.4636c0 .078-.0656.1805-.1846.3405L15.0997 6.635c.4677-.0102.9641.0595 1.3887.2974.0964.0534.123.1334.1292.2113v.5744c0 .082-.0882.1723-.1784.123a2.8163 2.8163 0 0 0-2.5723.0062c-.0861.0451-.1743-.0451-.1743-.1251v-.5477c0-.0882.002-.238.0902-.3713l1.4626-2.0881h-1.2718c-.078 0-.1415-.0534-.1436-.1354l.002.002zm4.808-.7466c1.0995 0 1.6944.9395 1.6944 2.1333 0 1.1528-.6564 2.0676-1.6943 2.0676-1.079 0-1.6656-.9395-1.6656-2.1087 0-1.1774.5948-2.0922 1.6656-2.0922zm.0062.7713c-.5456 0-.5805.7384-.5805 1.202 0 .4615-.0061 1.4481.5744 1.4481.5743 0 .601-.7958.601-1.282 0-.318-.0144-.6994-.1108-1.001-.082-.2625-.2482-.3671-.4841-.3671zm-6.008 3.3414c-.0493.041-.1395.0451-.1744.0164-.2543-.1949-.4246-.4923-.4246-.4923-.4061.4123-.6954.5374-1.2225.5374-.6215 0-1.1077-.3835-1.1077-1.1486a1.2512 1.2512 0 0 1 .7897-1.2041c.402-.1764.9641-.2072 1.3928-.2564 0 0 .0349-.4615-.0902-.6297a.521.521 0 0 0-.4164-.1908c-.2728 0-.5395.1477-.5928.4328-.0144.082-.0739.1518-.1395.1436L9.945 5.08a.1292.1292 0 0 1-.1108-.1537c.1641-.8657.9498-1.1282 1.6554-1.1282.361 0 .8307.0964 1.1158.3671.359.3344.3262.7795.3262 1.2677v1.1487c0 .3446.1436.4964.279.681.0471.0677.0574.1477-.002.197-.1519.125-.5703.4881-.5703.4881zm-.7467-1.7969v-.16c-.5353 0-1.1015.115-1.1015.7426 0 .318.1662.5333.4513.5333.2051 0 .3938-.1272.5128-.3344.1436-.2564.1374-.4943.1374-.7815zM2.9278 7.948c-.0472.041-.1375.045-.1723.0163-.2544-.1949-.4246-.4923-.4246-.4923-.4082.4123-.6954.5374-1.2226.5374-.6235 0-1.1076-.3835-1.1076-1.1486a1.2512 1.2512 0 0 1 .7897-1.2041c.402-.1764.964-.2072 1.3928-.2564 0 0 .0348-.4615-.0903-.6297a.521.521 0 0 0-.4164-.1908c-.2748 0-.5395.1477-.5928.4328-.0143.082-.0759.1518-.1395.1436L.2345 5.08a.1292.1292 0 0 1-.1087-.1537c.162-.8657.9497-1.1282 1.6553-1.1282.361 0 .8308.0964 1.1159.3671.359.3344.324.7795.324 1.2677v1.1487c0 .3446.1437.4964.279.681.0472.0677.0575.1477-.002.197-.1518.125-.5702.4881-.5702.4881zm-.7446-1.797v-.16c-.5354 0-1.1015.115-1.1015.7426 0 .318.164.5333.4512.5333.2052 0 .3939-.1272.5128-.3344.1436-.2564.1375-.4943.1375-.7815zm2.9127-.3343v2.002a.1379.1379 0 0 1-.1395.1374H4.218a.1374.1374 0 0 1-.1395-.1374v-3.766a.1379.1379 0 0 1 .1395-.1375h.6913a.1374.1374 0 0 1 .1374.1374v.482h.0143c.1805-.4758.519-.6994.9744-.6994.4636 0 .7528.2236.962.6995a1.0523 1.0523 0 0 1 1.0215-.6995c.3118 0 .6502.1272.8574.4143.236.318.1867.7795.1867 1.1857v2.3855c0 .076-.0636.1354-.1436.1354H8.181a.1374.1374 0 0 1-.1334-.1354v-2.004c0-.16.0144-.558-.0205-.7077-.0554-.2564-.2215-.3282-.4369-.3282a.4923.4923 0 0 0-.441.3118c-.076.1908-.0698.5087-.0698.724v2.0041c0 .076-.0635.1354-.1435.1354h-.7385a.1374.1374 0 0 1-.1333-.1354v-2.004c0-.4226.0677-1.042-.4574-1.042-.5334 0-.5128.603-.5128 1.042h.002zm16.8077 2.002a.1374.1374 0 0 1-.1374.1374h-.7405a.1374.1374 0 0 1-.1374-.1374v-3.766a.1374.1374 0 0 1 .1374-.1375h.683c.0821 0 .1396.0636.1396.1067v.5764h.0143c.2051-.517.4964-.7631 1.0092-.7631.3323 0 .6564.119.8636.4451.1928.3036.1928.8123.1928 1.1774V7.837a.1395.1395 0 0 1-.1415.119h-.7426a.1395.1395 0 0 1-.1313-.119V5.552c0-.763-.2933-.7856-.4635-.7856-.197 0-.357.1538-.4246.2953a1.7025 1.7025 0 0 0-.1231.722l.002 2.0349zM.1914 20.0582c-.1271 0-.1907-.0615-.1907-.1907v-4.4491c0-.1272.0636-.1908.1907-.1908H.616c.0616 0 .1129.0144.1477.039.0349.0246.0595.0738.0718.1436l.0575.3035c.6133-.4184 1.2102-.6276 1.7907-.6276.5948 0 .9969.2256 1.2081.6769.6318-.4513 1.2636-.677 1.8954-.677.441 0 .7794.1231 1.0153.3693.236.2502.3549.603.3549 1.0584v3.3538c0 .1271-.0656.1907-.1928.1907h-.5641c-.1272 0-.1928-.0615-.1928-.1907v-3.085c0-.318-.0616-.5539-.1805-.7057-.1231-.1538-.3139-.2297-.5744-.2297-.4677 0-.9353.1436-1.4092.4307a.997.997 0 0 1 .0103.1416v3.448c0 .1272-.0636.1908-.1908.1908H3.297c-.1272 0-.1908-.0615-.1908-.1907v-3.085c0-.318-.0615-.5539-.1825-.7057-.1231-.1538-.3139-.2297-.5744-.2297-.4861 0-.9517.1395-1.399.4205v3.5999c0 .1271-.0615.1907-.1907.1907H.1914zm9.731.1436c-.4533 0-.8-.1272-1.044-.3815-.242-.2544-.3631-.6133-.3631-1.0769v-3.321c0-.1292.0615-.1927.1908-.1927h.564c.1293 0 .1929.0635.1929.1907v3.0215c0 .3425.0656.5948.201.7569.1333.162.3487.242.642.242.4595 0 .923-.1518 1.3887-.4574v-3.565c0-.1272.0615-.1908.1908-.1908h.564c.1293 0 .1929.0636.1929.1908v4.4511c0 .1252-.0636.1887-.1928.1887h-.4103c-.0636 0-.1149-.0123-.1497-.0369-.0349-.0266-.0575-.0738-.0718-.1436l-.0657-.3323c-.5948.437-1.204.6564-1.8297.6564zm5.4399 0c-.5374 0-1.0195-.0882-1.4461-.2666a.3754.3754 0 0 1-.158-.1047c-.0287-.039-.043-.0984-.043-.1805v-.2687c0-.1148.0369-.1723.1148-.1723.0452 0 .1231.0205.238.0575.4225.1333.8615.199 1.3128.199.3138 0 .5517-.0616.7138-.1806.164-.121.244-.2954.244-.523a.4923.4923 0 0 0-.1476-.3734 1.606 1.606 0 0 0-.5415-.285l-.8144-.3037c-.7097-.2605-1.0625-.7056-1.0625-1.3333 0-.4143.16-.7487.484-1.001.3221-.2543.7447-.3815 1.2677-.3815a3.487 3.487 0 0 1 1.2164.2195c.076.0246.1313.0574.1641.0985.0308.041.0472.1025.0472.1846v.2584c0 .1149-.041.1723-.123.1723a.8615.8615 0 0 1-.2216-.0472 3.5495 3.5495 0 0 0-1.0359-.1538c-.6112 0-.919.2072-.919.6195 0 .164.0514.2953.154.3897.1025.0964.3035.201.603.3159l.7466.2872c.3774.1436.6482.318.8144.519.1661.1989.2482.4574.2482.7753 0 .4513-.1682.8102-.5067 1.0769-.3385.2666-.7877.4-1.3497.4v.002zm3.0645-.1436c-.1272 0-.1928-.0615-.1928-.1907v-4.4491c0-.1272.0656-.1908.1928-.1908h.5641c.1272 0 .1928.0636.1928.1908v4.4511c0 .1251-.0656.1887-.1928.1887h-.564zm.2872-5.688c-.1846 0-.3303-.0513-.437-.1559a.558.558 0 0 1-.1579-.4143c0-.1724.0534-.3098.158-.4144a.5907.5907 0 0 1 .4369-.158c.1846 0 .3282.0534.4349.158.1066.1026.1579.242.1579.4144 0 .1702-.0513.3076-.158.4143-.1046.1026-.2502.1559-.4348.1559zm4.002 5.7926c-.7529 0-1.3293-.2133-1.7272-.642-.4-.4307-.599-1.0502-.599-1.8625 0-.8061.2052-1.4318.6175-1.8728.4102-.441.9948-.6625 1.7476-.6625.3446 0 .683.0615 1.0154.1825.0697.0247.119.0554.1477.0944s.043.1026.043.1908v.2564c0 .1271-.041.1907-.123.1907-.0329 0-.082-.0082-.1539-.0287a2.8307 2.8307 0 0 0-.7959-.1128c-.5353 0-.923.1333-1.1589.404s-.3528.6996-.3528 1.2924v.123c0 .5764.119 1.001.359 1.2718.24.2687.6174.404 1.1343.404.2666 0 .5538-.043.8615-.1332.0718-.0206.119-.0288.1436-.0288.082 0 .1251.0636.1251.1908v.2585c0 .082-.0123.1435-.039.1805-.0246.0369-.0759.0718-.1518.1025-.3138.1354-.6769.201-1.0933.201z", "Instagram": "M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077", "Facebook": "M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z", "TikTok": "M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z", "YouTube": "M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"};
+  const ico = n => ICONS[n] ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONS[n]}"/></svg>` : '';
+  const tiles = obj => Object.entries(obj)
+    .map(([n, u]) => u ? `<a href="${esc(u)}" ${tgt(u)}><span class="nm">${ico(n)}${esc(n)}</span></a>` : `<a class="soon" aria-disabled="true"><span class="nm">${ico(n)}${esc(n)}</span></a>`).join('');
+
+  const story = r => (r.about || []).map(t => `<p>${esc(t)}</p>`).join('');
+  const credits = r => r.credits ? `<details class="credits"><summary>Credits</summary><p>${r.credits.map(esc).join('<br>')}</p></details>` : '';
+  const [latest, ...rest] = RELEASES;
+  document.getElementById('f-story').innerHTML = story(latest);
+  document.getElementById('f-credits').innerHTML = credits(latest);
+  document.getElementById('f-title').textContent = latest.title;
+  document.getElementById('f-meta').textContent = `${latest.kind} · ${latest.year} · ${latest.tracks} tracks`;
+  // Bandcamp's player only loads on your own site (GitHub Pages). Inside a framed
+  // preview it is blocked, so show the tracklist with a link instead.
+  const box = document.getElementById('f-embed');
+  const bcUrl = latest.links.Bandcamp;
+  if (latest.bandcampId && window.self === window.top) {
+    box.classList.add('on');
+    box.innerHTML = `<iframe title="${esc(latest.title)} on Bandcamp" loading="lazy" src="https://bandcamp.com/EmbeddedPlayer/album=${encodeURIComponent(latest.bandcampId)}/size=large/bgcol=ffffff/linkcol=b8462b/artwork=none/tracklist=true/transparent=true/" seamless></iframe>`;
+  } else if (latest.tracklist) {
+    box.classList.add('tl');
+    box.innerHTML = `<ol>${latest.tracklist.map(([t, d]) => `<li><span>${esc(t)}</span><time>${esc(d)}</time></li>`).join('')}</ol>`
+      + (bcUrl ? `<a class="btn" href="${esc(bcUrl)}" ${ext}>▶ Play on Bandcamp</a>` : '');
+  } else box.remove();
+  document.getElementById('f-links').innerHTML = chips(latest.links);
+  if (latest.cover) document.getElementById('f-cover').outerHTML = cover(latest).replace('class="cover', 'id="f-cover" class="cover');
+  document.getElementById('older').innerHTML = rest.map(r =>
+    `<div class="feat">${cover(r)}<div><h3>${esc(r.title)}</h3><p class="meta">${esc(r.kind)} · ${esc(r.year)} · ${esc(r.tracks)} tracks</p><div class="story">${story(r)}</div><div class="chips">${chips(r.links)}</div>${credits(r)}</div></div>`
+  ).join('');
+  document.getElementById('comps').innerHTML = COMPILATIONS.map(c =>
+    `<div class="comp"><img src="${esc(c.cover)}" alt="${esc(c.title)} cover" width="90" height="90" loading="lazy"><div><time>${esc(c.year)}</time><b>${esc(c.title)}</b><span>Our track “${esc(c.track)}” · ${esc(c.label)}</span></div><a class="btn ghost" href="${esc(c.url)}" ${ext}>Listen</a></div>`
+  ).join('');
+  document.getElementById('stream').innerHTML = tiles(STREAMING);
+  document.getElementById('social').innerHTML = tiles(SOCIAL);
+  document.getElementById('foot').insertAdjacentHTML('beforeend', Object.entries(SOCIAL).filter(([, u]) => u)
+    .map(([n, u]) => `<a href="${esc(u)}" ${tgt(u)}>${esc(n)}</a>`).join(''));
+
+  // ---- the walking mammoth ----
+  // The mammoth walks forever on the spot while the landscape scrolls past it
+  // (ground at foot speed, hills slower, mountains slower still, stars barely).
+  // When the section changes, the row of titles slides so the active one sits
+  // above the mammoth. Legs are driven by distance, so feet stay planted.
+  const header = document.querySelector('header');
+  const win = document.querySelector('.links');
+  const row = win.querySelector('.row');
+  const mam = win.querySelector('.mam');
+  const dusts = win.querySelector('.dusts');
+  const links = [...row.querySelectorAll('a')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const legs = {lf1: [271, 400], lr1: [813, 400], lf2: [271, 400], lr2: [813, 400]}; // hip/shoulder pivots (svg units)
+  const el = id => mam.querySelector('#' + id);
+  const SPEED = 0.05;   // px per ms the ground moves: lower is slower
+  const STRIDE = 56;    // px travelled per full leg cycle: longer = fewer, heavier steps
+  const SWING = 11;     // leg swing in degrees
+  // parallax layers of the header background, front to back: [speed factor, tile width, y]
+  const LAYERS = [[1, 240, '100%'], [0.5, 1100, '100%'], [0.2, 1600, 'calc(100% - 2px)']];
+  const sky = header.querySelector('.sky');
+  let g = 0, phase = 0, amp = 0, raf = 0, last = 0, active = links[0];
+  const footX = local => mam.offsetLeft + mam.offsetWidth - (local + 20) / 981 * mam.offsetWidth; // facing right
+  function dust(px, n = 4) {
+    for (let i = 0; i < n; i++) {
+      const s = document.createElement('i');
+      s.className = 'dust';
+      const dir = (i % 2 ? 1 : -1) * (6 + Math.random() * 14);
+      s.style.left = (px + g + (Math.random() - .5) * 8) + 'px'; // pinned to the ground, which scrolls away
+      s.style.setProperty('--dx', dir + 'px');
+      s.style.setProperty('--dy', -(3 + Math.random() * 9) + 'px');
+      s.style.animationDelay = (i * 40) + 'ms';
+      s.addEventListener('animationend', () => s.remove());
+      dusts.appendChild(s);
+    }
+  }
+  function pose() {
+    const a = SWING * amp * Math.sin(phase);
+    for (const [id, [cx, cy]] of Object.entries(legs)) {
+      const sign = (id === 'lf1' || id === 'lr2') ? 1 : -1; // diagonal pairs move together
+      el(id).setAttribute('transform', `${id.endsWith('2') ? 'translate(-44,0) ' : ''}rotate(${(sign * a).toFixed(2)} ${cx} ${cy})`);
+    }
+    const dip = amp * 1.6 * (1 - Math.abs(Math.cos(phase))); // heaviest at footfall
+    const roll = amp * 0.7 * Math.sin(2 * phase);
+    const bt = `translate(0 ${(dip * 11).toFixed(1)}) rotate(${(-roll).toFixed(2)} 480 310)`; // body sinks on each footfall
+    el('bod').setAttribute('transform', bt);
+    el('head').setAttribute('transform', bt);
+    el('tusk').setAttribute('transform', bt);
+    el('eye').setAttribute('transform', bt);
+    { const tt = bt + ` rotate(${(amp * 4 * Math.sin(phase + 0.6)).toFixed(2)} 192 240)`; el('trunk').setAttribute('transform', tt); el('gapm').setAttribute('transform', tt); } // trunk swings, its gap with it
+    el('fringe').setAttribute('transform', bt + ` translate(0 450) skewX(${(-amp * 2.5 * Math.cos(phase)).toFixed(2)}) translate(0 -450)`); // hair swings from its roots
+    // the world scrolls left past the mammoth; each layer wraps at its tile width
+    const pos = LAYERS.map(([f, w, y]) => `${(-(g * f % w)).toFixed(1)}px ${y}`);
+    header.style.backgroundPosition = pos.join(', ') + ', 0 0';
+    sky.style.backgroundPosition = `${(-(g * 0.03 % 520)).toFixed(1)}px 0`; // stars drift very slowly
+    header.style.setProperty('--sx', (-(g * 0.03 % 730)).toFixed(1) + 'px');
+    dusts.style.transform = `translateX(${(-g).toFixed(1)}px)`;
+  }
+  function step(t) {
+    const dt = Math.min(100, t - last); last = t;
+    // heavy gait: slower as a foot plants, surging mid-stride
+    const gait = 0.55 + 0.45 * Math.abs(Math.cos(phase));
+    const v = SPEED * dt * gait * Math.max(amp, 0.2);
+    const before = Math.floor((phase - Math.PI / 2) / Math.PI);
+    g += v;
+    phase += v / STRIDE * 2 * Math.PI;
+    const now = Math.floor((phase - Math.PI / 2) / Math.PI);
+    if (now !== before) dust(footX(now % 2 ? 271 : 813)); // a footfall: alternate front and rear feet
+    amp = Math.min(1, amp + dt / 900);
+    pose();
+    raf = requestAnimationFrame(step);
+  }
+  function go() { if (!raf && !reduce.matches) { last = performance.now(); raf = requestAnimationFrame(step); } }
+  function halt() { cancelAnimationFrame(raf); raf = 0; amp = 0; pose(); }
+  reduce.addEventListener('change', () => reduce.matches ? halt() : go());
+  // slide the titles so this link is centred over the mammoth
+  const slide = a => { row.style.transform = `translateX(${(win.clientWidth / 2 - (a.offsetLeft + a.offsetWidth / 2)).toFixed(1)}px)`; };
+  function setActive(a) {
+    links.forEach(l => l.classList.toggle('on', l === a));
+    active = a; slide(a);
+  }
+  links.forEach(a => {
+    a.addEventListener('click', () => setActive(a));
+    a.addEventListener('focus', () => slide(a));            // keyboard: bring the focused title into view
+    a.addEventListener('blur', () => slide(active));
+  });
+  // follow the page. One rule, checked on every scroll: the active section is the
+  // last one whose top has passed 40% of the way down the screen; at the very
+  // bottom of the page it is the last section (too short to reach that line).
+  // After a click, wait until the page has finished scrolling there.
+  const secs = links.filter(l => l.hash).map(l => [l, document.querySelector(l.hash)]).filter(([, s]) => s);
+  let clicked = false, unlock = 0;
+  function current() {
+    const doc = document.documentElement;
+    if (innerHeight + scrollY >= doc.scrollHeight - 8) return secs[secs.length - 1][0];
+    let a = secs[0][0];
+    for (const [l, s] of secs) if (s.getBoundingClientRect().top <= innerHeight * 0.4) a = l;
+    return a;
+  }
+  function check() { if (clicked) return; const a = current(); if (a !== active) setActive(a); }
+  const release = () => { clicked = false; clearTimeout(unlock); };
+  links.forEach(a => a.addEventListener('click', () => {
+    if (!a.hash) return;
+    clicked = true; clearTimeout(unlock); unlock = setTimeout(release, 1500); // fallback if scrollend never comes
+  }));
+  addEventListener('scrollend', () => { if (clicked) release(); });
+  addEventListener('scroll', check, {passive: true});
+  // first position without the slide animation
+  row.style.transition = 'none';
+  setActive(location.hash ? (links.find(a => a.hash === location.hash) || current()) : current());
+  row.offsetWidth; row.style.transition = '';
+  const fit = new ResizeObserver(() => slide(active)); // fonts loading, window resizing
+  fit.observe(win); fit.observe(row);
+  pose(); go();
+}
+</script>
+</body>
+</html>
