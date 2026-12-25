@@ -49,24 +49,24 @@ header{position:sticky;top:0;z-index:10;isolation:isolate;
 .weather i.fly{top:auto;bottom:var(--y);border-radius:50%;box-shadow:0 0 6px 2px #ffe58a99;animation:fly var(--t) ease-in-out forwards}
 @keyframes fall{0%{opacity:0;transform:translate(0,0) rotate(0)}10%{opacity:var(--o)}85%{opacity:var(--o)}100%{opacity:0;transform:translate(var(--dx),130px) rotate(var(--rot))}}
 @keyframes fly{0%{opacity:0;transform:translate(0,0)}25%{opacity:.95}50%{opacity:.3}75%{opacity:.9}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
-.sky{position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='130'%3E%3Ccircle cx='235.2' cy='33.3' r='1.4' fill='%23fff6e8' opacity='0.56'/%3E%3Ccircle cx='264.1' cy='34.9' r='0.7' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='247.4' cy='36.4' r='0.7' fill='%23fff6e8' opacity='0.41'/%3E%3Ccircle cx='157.8' cy='7.1' r='1.4' fill='%23fff6e8' opacity='1'/%3E%3Ccircle cx='329.9' cy='35.3' r='0.9' fill='%23fff6e8' opacity='0.7'/%3E%3Ccircle cx='340.0' cy='36.5' r='0.7' fill='%23fff6e8' opacity='0.58'/%3E%3Ccircle cx='432.5' cy='5.5' r='0.6' fill='%23fff6e8' opacity='0.69'/%3E%3Ccircle cx='125.8' cy='3.7' r='0.9' fill='%23fff6e8' opacity='0.77'/%3E%3Ccircle cx='307.3' cy='12.9' r='0.7' fill='%23fff6e8' opacity='0.83'/%3E%3Ccircle cx='259.9' cy='11.1' r='0.8' fill='%23fff6e8' opacity='0.74'/%3E%3Ccircle cx='286.7' cy='26.2' r='0.8' fill='%23fff6e8' opacity='0.57'/%3E%3Ccircle cx='119.4' cy='18.2' r='0.6' fill='%23fff6e8' opacity='0.74'/%3E%3Ccircle cx='56.1' cy='8.0' r='0.8' fill='%23fff6e8' opacity='0.76'/%3E%3Ccircle cx='498.2' cy='21.4' r='0.7' fill='%23fff6e8' opacity='0.85'/%3E%3Ccircle cx='27.2' cy='23.0' r='1.2' fill='%23fff6e8' opacity='0.63'/%3E%3Ccircle cx='38.0' cy='37.2' r='1.4' fill='%23fff6e8' opacity='0.58'/%3E%3Ccircle cx='175.2' cy='19.4' r='0.6' fill='%23fff6e8' opacity='0.89'/%3E%3Ccircle cx='394.2' cy='8.6' r='0.7' fill='%23fff6e8' opacity='0.9'/%3E%3Ccircle cx='5.7' cy='28.0' r='0.9' fill='%23fff6e8' opacity='0.5'/%3E%3Ccircle cx='290.8' cy='27.1' r='0.7' fill='%23fff6e8' opacity='0.81'/%3E%3Ccircle cx='400.2' cy='25.5' r='0.9' fill='%23fff6e8' opacity='0.5'/%3E%3Ccircle cx='218.8' cy='13.9' r='0.8' fill='%23fff6e8' opacity='0.92'/%3E%3Ccircle cx='506.9' cy='35.2' r='0.6' fill='%23fff6e8' opacity='0.46'/%3E%3Ccircle cx='205.0' cy='49.8' r='0.6' fill='%23fff6e8' opacity='0.3'/%3E%3Ccircle cx='76.1' cy='26.7' r='0.6' fill='%23fff6e8' opacity='0.73'/%3E%3Ccircle cx='171.1' cy='18.6' r='0.6' fill='%23fff6e8' opacity='0.54'/%3E%3Ccircle cx='108.5' cy='37.6' r='0.6' fill='%23fff6e8' opacity='0.56'/%3E%3Ccircle cx='193.3' cy='27.4' r='1' fill='%23fff6e8' opacity='0.62'/%3E%3Ccircle cx='298.8' cy='22.5' r='0.7' fill='%23fff6e8' opacity='0.6'/%3E%3Ccircle cx='118.8' cy='36.2' r='1.2' fill='%23fff6e8' opacity='0.44'/%3E%3Ccircle cx='384.5' cy='26.7' r='0.9' fill='%23fff6e8' opacity='0.77'/%3E%3Ccircle cx='313.8' cy='25.6' r='0.6' fill='%23fff6e8' opacity='0.5'/%3E%3Ccircle cx='266.4' cy='16.3' r='1.2' fill='%23fff6e8' opacity='0.82'/%3E%3Ccircle cx='133.6' cy='48.1' r='0.8' fill='%23fff6e8' opacity='0.43'/%3E%3Ccircle cx='483.2' cy='28.7' r='0.9' fill='%23fff6e8' opacity='0.63'/%3E%3Ccircle cx='443.2' cy='36.4' r='0.8' fill='%23fff6e8' opacity='0.45'/%3E%3Ccircle cx='475.8' cy='15.9' r='0.9' fill='%23fff6e8' opacity='0.71'/%3E%3Ccircle cx='31.4' cy='11.9' r='0.8' fill='%23fff6e8' opacity='0.79'/%3E%3Ccircle cx='506.0' cy='7.2' r='0.7' fill='%23fff6e8' opacity='1'/%3E%3Ccircle cx='509.9' cy='38.8' r='1' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='306.7' cy='25.7' r='0.8' fill='%23fff6e8' opacity='0.72'/%3E%3Ccircle cx='500.6' cy='3.2' r='1.2' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='35.0' cy='19.4' r='0.7' fill='%23fff6e8' opacity='0.91'/%3E%3Ccircle cx='39.1' cy='32.6' r='1.2' fill='%23fff6e8' opacity='0.42'/%3E%3Ccircle cx='486.8' cy='15.3' r='0.8' fill='%23fff6e8' opacity='0.68'/%3E%3Ccircle cx='356.3' cy='52.4' r='0.9' fill='%23fff6e8' opacity='0.48'/%3E%3Ccircle cx='15.7' cy='30.0' r='0.6' fill='%23fff6e8' opacity='0.64'/%3E%3Ccircle cx='198.8' cy='34.6' r='1' fill='%23fff6e8' opacity='0.42'/%3E%3Ccircle cx='47.1' cy='8.5' r='0.8' fill='%23fff6e8' opacity='0.99'/%3E%3Ccircle cx='378.7' cy='23.8' r='1.2' fill='%23fff6e8' opacity='0.74'/%3E%3Ccircle cx='238.0' cy='27.9' r='1' fill='%23fff6e8' opacity='0.47'/%3E%3Ccircle cx='390.1' cy='3.7' r='1' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='11.6' cy='27.6' r='1.4' fill='%23fff6e8' opacity='0.67'/%3E%3Ccircle cx='478.6' cy='16.3' r='0.6' fill='%23fff6e8' opacity='0.68'/%3E%3Ccircle cx='74.5' cy='36.3' r='1' fill='%23fff6e8' opacity='0.44'/%3E%3Ccircle cx='471.0' cy='11.0' r='0.7' fill='%23fff6e8' opacity='0.71'/%3E%3Ccircle cx='346.3' cy='13.1' r='0.9' fill='%23fff6e8' opacity='0.9'/%3E%3Ccircle cx='392.4' cy='13.2' r='0.7' fill='%23fff6e8' opacity='0.71'/%3E%3Ccircle cx='303.2' cy='19.7' r='0.7' fill='%23fff6e8' opacity='0.55'/%3E%3Ccircle cx='182.4' cy='24.2' r='0.6' fill='%23fff6e8' opacity='0.83'/%3E%3Ccircle cx='143.9' cy='11.5' r='0.9' fill='%23fff6e8' opacity='0.77'/%3E%3Ccircle cx='481.4' cy='20.5' r='1' fill='%23fff6e8' opacity='0.69'/%3E%3Ccircle cx='164.0' cy='49.0' r='0.9' fill='%23fff6e8' opacity='0.37'/%3E%3Ccircle cx='430.9' cy='17.6' r='1' fill='%23fff6e8' opacity='0.53'/%3E%3Ccircle cx='368.5' cy='34.0' r='0.8' fill='%23fff6e8' opacity='0.61'/%3E%3Ccircle cx='293.3' cy='37.9' r='0.9' fill='%23fff6e8' opacity='0.51'/%3E%3Ccircle cx='12.9' cy='20.5' r='0.7' fill='%23fff6e8' opacity='0.81'/%3E%3Ccircle cx='511.7' cy='8.5' r='0.6' fill='%23fff6e8' opacity='0.87'/%3E%3Ccircle cx='340.6' cy='47.2' r='1.2' fill='%23fff6e8' opacity='0.36'/%3E%3Ccircle cx='428.4' cy='16.3' r='1.2' fill='%23fff6e8' opacity='0.52'/%3E%3Ccircle cx='245.5' cy='14.0' r='0.8' fill='%23fff6e8' opacity='0.88'/%3E%3Ccircle cx='280.6' cy='55.0' r='1.4' fill='%23fff6e8' opacity='0.29'/%3E%3Ccircle cx='441.4' cy='13.2' r='0.9' fill='%23fff6e8' opacity='0.96'/%3E%3Ccircle cx='375.6' cy='9.3' r='0.9' fill='%23fff6e8' opacity='0.66'/%3E%3Ccircle cx='461.4' cy='2.4' r='1' fill='%23fff6e8' opacity='0.9'/%3E%3Ccircle cx='457.2' cy='46.6' r='0.9' fill='%23fff6e8' opacity='0.4'/%3E%3Ccircle cx='510.8' cy='7.5' r='1.4' fill='%23fff6e8' opacity='0.97'/%3E%3Ccircle cx='333.6' cy='14.2' r='0.9' fill='%23fff6e8' opacity='0.96'/%3E%3Ccircle cx='508.2' cy='32.1' r='1.4' fill='%23fff6e8' opacity='0.73'/%3E%3Ccircle cx='136.2' cy='14.2' r='1' fill='%23fff6e8' opacity='0.57'/%3E%3C/svg%3E") repeat-x 0 0/520px 130px;-webkit-mask-image:radial-gradient(circle at calc(34% + 6.4px) 30px,transparent 21px,#000 24px);mask-image:radial-gradient(circle at calc(34% + 6.4px) 30px,transparent 21px,#000 24px)} /* a hole where the moon is: no star ever crosses it */
+.sky{position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='130'%3E%3Ccircle cx='235.2' cy='33.3' r='1.4' fill='%23fff6e8' opacity='0.56'/%3E%3Ccircle cx='264.1' cy='34.9' r='0.7' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='247.4' cy='36.4' r='0.7' fill='%23fff6e8' opacity='0.41'/%3E%3Ccircle cx='157.8' cy='7.1' r='1.4' fill='%23fff6e8' opacity='1'/%3E%3Ccircle cx='329.9' cy='35.3' r='0.9' fill='%23fff6e8' opacity='0.7'/%3E%3Ccircle cx='340.0' cy='36.5' r='0.7' fill='%23fff6e8' opacity='0.58'/%3E%3Ccircle cx='432.5' cy='5.5' r='0.6' fill='%23fff6e8' opacity='0.69'/%3E%3Ccircle cx='125.8' cy='3.7' r='0.9' fill='%23fff6e8' opacity='0.77'/%3E%3Ccircle cx='307.3' cy='12.9' r='0.7' fill='%23fff6e8' opacity='0.83'/%3E%3Ccircle cx='259.9' cy='11.1' r='0.8' fill='%23fff6e8' opacity='0.74'/%3E%3Ccircle cx='286.7' cy='26.2' r='0.8' fill='%23fff6e8' opacity='0.57'/%3E%3Ccircle cx='119.4' cy='18.2' r='0.6' fill='%23fff6e8' opacity='0.74'/%3E%3Ccircle cx='56.1' cy='8.0' r='0.8' fill='%23fff6e8' opacity='0.76'/%3E%3Ccircle cx='498.2' cy='21.4' r='0.7' fill='%23fff6e8' opacity='0.85'/%3E%3Ccircle cx='27.2' cy='23.0' r='1.2' fill='%23fff6e8' opacity='0.63'/%3E%3Ccircle cx='38.0' cy='37.2' r='1.4' fill='%23fff6e8' opacity='0.58'/%3E%3Ccircle cx='175.2' cy='19.4' r='0.6' fill='%23fff6e8' opacity='0.89'/%3E%3Ccircle cx='394.2' cy='8.6' r='0.7' fill='%23fff6e8' opacity='0.9'/%3E%3Ccircle cx='5.7' cy='28.0' r='0.9' fill='%23fff6e8' opacity='0.5'/%3E%3Ccircle cx='290.8' cy='27.1' r='0.7' fill='%23fff6e8' opacity='0.81'/%3E%3Ccircle cx='400.2' cy='25.5' r='0.9' fill='%23fff6e8' opacity='0.5'/%3E%3Ccircle cx='218.8' cy='13.9' r='0.8' fill='%23fff6e8' opacity='0.92'/%3E%3Ccircle cx='506.9' cy='35.2' r='0.6' fill='%23fff6e8' opacity='0.46'/%3E%3Ccircle cx='205.0' cy='49.8' r='0.6' fill='%23fff6e8' opacity='0.3'/%3E%3Ccircle cx='76.1' cy='26.7' r='0.6' fill='%23fff6e8' opacity='0.73'/%3E%3Ccircle cx='171.1' cy='18.6' r='0.6' fill='%23fff6e8' opacity='0.54'/%3E%3Ccircle cx='108.5' cy='37.6' r='0.6' fill='%23fff6e8' opacity='0.56'/%3E%3Ccircle cx='193.3' cy='27.4' r='1' fill='%23fff6e8' opacity='0.62'/%3E%3Ccircle cx='298.8' cy='22.5' r='0.7' fill='%23fff6e8' opacity='0.6'/%3E%3Ccircle cx='118.8' cy='36.2' r='1.2' fill='%23fff6e8' opacity='0.44'/%3E%3Ccircle cx='384.5' cy='26.7' r='0.9' fill='%23fff6e8' opacity='0.77'/%3E%3Ccircle cx='313.8' cy='25.6' r='0.6' fill='%23fff6e8' opacity='0.5'/%3E%3Ccircle cx='266.4' cy='16.3' r='1.2' fill='%23fff6e8' opacity='0.82'/%3E%3Ccircle cx='133.6' cy='48.1' r='0.8' fill='%23fff6e8' opacity='0.43'/%3E%3Ccircle cx='483.2' cy='28.7' r='0.9' fill='%23fff6e8' opacity='0.63'/%3E%3Ccircle cx='443.2' cy='36.4' r='0.8' fill='%23fff6e8' opacity='0.45'/%3E%3Ccircle cx='475.8' cy='15.9' r='0.9' fill='%23fff6e8' opacity='0.71'/%3E%3Ccircle cx='31.4' cy='11.9' r='0.8' fill='%23fff6e8' opacity='0.79'/%3E%3Ccircle cx='506.0' cy='7.2' r='0.7' fill='%23fff6e8' opacity='1'/%3E%3Ccircle cx='509.9' cy='38.8' r='1' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='306.7' cy='25.7' r='0.8' fill='%23fff6e8' opacity='0.72'/%3E%3Ccircle cx='500.6' cy='3.2' r='1.2' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='35.0' cy='19.4' r='0.7' fill='%23fff6e8' opacity='0.91'/%3E%3Ccircle cx='39.1' cy='32.6' r='1.2' fill='%23fff6e8' opacity='0.42'/%3E%3Ccircle cx='486.8' cy='15.3' r='0.8' fill='%23fff6e8' opacity='0.68'/%3E%3Ccircle cx='356.3' cy='52.4' r='0.9' fill='%23fff6e8' opacity='0.48'/%3E%3Ccircle cx='15.7' cy='30.0' r='0.6' fill='%23fff6e8' opacity='0.64'/%3E%3Ccircle cx='198.8' cy='34.6' r='1' fill='%23fff6e8' opacity='0.42'/%3E%3Ccircle cx='47.1' cy='8.5' r='0.8' fill='%23fff6e8' opacity='0.99'/%3E%3Ccircle cx='378.7' cy='23.8' r='1.2' fill='%23fff6e8' opacity='0.74'/%3E%3Ccircle cx='238.0' cy='27.9' r='1' fill='%23fff6e8' opacity='0.47'/%3E%3Ccircle cx='390.1' cy='3.7' r='1' fill='%23fff6e8' opacity='0.65'/%3E%3Ccircle cx='11.6' cy='27.6' r='1.4' fill='%23fff6e8' opacity='0.67'/%3E%3Ccircle cx='478.6' cy='16.3' r='0.6' fill='%23fff6e8' opacity='0.68'/%3E%3Ccircle cx='74.5' cy='36.3' r='1' fill='%23fff6e8' opacity='0.44'/%3E%3Ccircle cx='471.0' cy='11.0' r='0.7' fill='%23fff6e8' opacity='0.71'/%3E%3Ccircle cx='346.3' cy='13.1' r='0.9' fill='%23fff6e8' opacity='0.9'/%3E%3Ccircle cx='392.4' cy='13.2' r='0.7' fill='%23fff6e8' opacity='0.71'/%3E%3Ccircle cx='303.2' cy='19.7' r='0.7' fill='%23fff6e8' opacity='0.55'/%3E%3Ccircle cx='182.4' cy='24.2' r='0.6' fill='%23fff6e8' opacity='0.83'/%3E%3Ccircle cx='143.9' cy='11.5' r='0.9' fill='%23fff6e8' opacity='0.77'/%3E%3Ccircle cx='481.4' cy='20.5' r='1' fill='%23fff6e8' opacity='0.69'/%3E%3Ccircle cx='164.0' cy='49.0' r='0.9' fill='%23fff6e8' opacity='0.37'/%3E%3Ccircle cx='430.9' cy='17.6' r='1' fill='%23fff6e8' opacity='0.53'/%3E%3Ccircle cx='368.5' cy='34.0' r='0.8' fill='%23fff6e8' opacity='0.61'/%3E%3Ccircle cx='293.3' cy='37.9' r='0.9' fill='%23fff6e8' opacity='0.51'/%3E%3Ccircle cx='12.9' cy='20.5' r='0.7' fill='%23fff6e8' opacity='0.81'/%3E%3Ccircle cx='511.7' cy='8.5' r='0.6' fill='%23fff6e8' opacity='0.87'/%3E%3Ccircle cx='340.6' cy='47.2' r='1.2' fill='%23fff6e8' opacity='0.36'/%3E%3Ccircle cx='428.4' cy='16.3' r='1.2' fill='%23fff6e8' opacity='0.52'/%3E%3Ccircle cx='245.5' cy='14.0' r='0.8' fill='%23fff6e8' opacity='0.88'/%3E%3Ccircle cx='280.6' cy='55.0' r='1.4' fill='%23fff6e8' opacity='0.29'/%3E%3Ccircle cx='441.4' cy='13.2' r='0.9' fill='%23fff6e8' opacity='0.96'/%3E%3Ccircle cx='375.6' cy='9.3' r='0.9' fill='%23fff6e8' opacity='0.66'/%3E%3Ccircle cx='461.4' cy='2.4' r='1' fill='%23fff6e8' opacity='0.9'/%3E%3Ccircle cx='457.2' cy='46.6' r='0.9' fill='%23fff6e8' opacity='0.4'/%3E%3Ccircle cx='510.8' cy='7.5' r='1.4' fill='%23fff6e8' opacity='0.97'/%3E%3Ccircle cx='333.6' cy='14.2' r='0.9' fill='%23fff6e8' opacity='0.96'/%3E%3Ccircle cx='508.2' cy='32.1' r='1.4' fill='%23fff6e8' opacity='0.73'/%3E%3Ccircle cx='136.2' cy='14.2' r='1' fill='%23fff6e8' opacity='0.57'/%3E%3C/svg%3E") repeat-x 0 0/520px 130px;-webkit-mask-image:radial-gradient(circle at calc(12% + 15.2px) 30px,transparent 21px,#000 24px);mask-image:radial-gradient(circle at calc(12% + 15.2px) 30px,transparent 21px,#000 24px)} /* a hole where the moon is: no star ever crosses it */
 .sky i{position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='730' height='130'%3E%3Ccircle cx='104.6' cy='25.2' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M101.1 25.2H108.1M104.6 21.7V28.7' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='378.4' cy='29.9' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M374.9 29.9H381.9M378.4 26.4V33.4' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='250.0' cy='35.7' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M246.5 35.7H253.5M250.0 32.2V39.2' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='363.8' cy='13.0' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M360.3 13.0H367.3M363.8 9.5V16.5' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='295.5' cy='13.3' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M292.0 13.3H299.0M295.5 9.8V16.8' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='462.9' cy='31.5' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M459.4 31.5H466.4M462.9 28.0V35.0' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='550.9' cy='11.6' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M547.4 11.6H554.4M550.9 8.1V15.1' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='156.4' cy='12.2' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M152.9 12.2H159.9M156.4 8.7V15.7' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3Ccircle cx='672.2' cy='11.9' r='1.3' fill='%23fffaf0'/%3E%3Cpath d='M668.7 11.9H675.7M672.2 8.4V15.4' stroke='%23fffaf0' stroke-width='.5' opacity='.6'/%3E%3C/svg%3E") repeat-x var(--sx,0px) top/730px 130px;animation:twinkle 3.8s ease-in-out infinite alternate}
-header::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='40' height='40' fill='white'/%3E%3Ccircle cx='26' cy='15' r='13' fill='black'/%3E%3C/mask%3E%3CradialGradient id='g'%3E%3Cstop offset='.45' stop-color='%23fff1d6' stop-opacity='.35'/%3E%3Cstop offset='1' stop-color='%23fff1d6' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%231d1b3e'/%3E%3Cstop offset='1' stop-color='%23302955'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='20' cy='20' r='20' fill='url%28%23g%29'/%3E%3Ccircle cx='20' cy='20' r='12' fill='%23fbeccf' mask='url%28%23m%29'/%3E%3C/svg%3E") no-repeat 34% 10px/40px 40px}
+header::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='40' height='40' fill='white'/%3E%3Ccircle cx='26' cy='15' r='13' fill='black'/%3E%3C/mask%3E%3CradialGradient id='g'%3E%3Cstop offset='.45' stop-color='%23fff1d6' stop-opacity='.35'/%3E%3Cstop offset='1' stop-color='%23fff1d6' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%231d1b3e'/%3E%3Cstop offset='1' stop-color='%23302955'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='20' cy='20' r='20' fill='url%28%23g%29'/%3E%3Ccircle cx='20' cy='20' r='12' fill='%23fbeccf' mask='url%28%23m%29'/%3E%3C/svg%3E") no-repeat 12% 10px/40px 40px}
 @keyframes twinkle{0%{opacity:1}55%{opacity:.85}100%{opacity:.15}}
-@media(prefers-reduced-motion:reduce){.sky i{animation:none}.weather{display:none}.row{transition:none}}
+@media(prefers-reduced-motion:reduce){.sky i{animation:none}.weather{display:none}}
 .row .rule{visibility:hidden}
 .bar{display:flex;align-items:flex-end;gap:24px;max-width:1240px;margin-inline:auto;padding:12px max(5vw,16px) 0}
 .logo{flex:none;padding-bottom:30px}
 .logo img{height:30px;width:auto}
 .links{position:relative;flex:1;overflow:clip;-webkit-mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,transparent,#000 48px,#000 calc(100% - 48px),transparent)}
-.row{position:relative;display:flex;width:max-content;padding-bottom:60px;transition:transform 1.8s cubic-bezier(.5,0,.25,1)}
-.dusts{position:absolute;left:0;bottom:0;width:0;height:0}
+.row{position:relative;display:flex;width:max-content;padding-bottom:60px}
+.dusts{position:absolute;left:0;bottom:0;width:0;height:0;z-index:2} /* in front of the mammoth */
 .row a{display:block;padding:12px 16px 8px;font-size:18px;font-weight:400;text-decoration:none;color:var(--grey);transition:color .2s}
 .row a{color:#cfc8de}.row a:hover,.row a.on{color:#fff}
 .row .rule{position:absolute;left:0;right:0;bottom:0}
 .mam{position:absolute;left:calc(50% - 42px);bottom:4px;width:84px;height:55.5px;pointer-events:none;will-change:transform}
 .mam svg{width:100%;height:100%;overflow:visible}
-.mam.right svg{transform:scaleX(-1)}
+.mam svg{transform:scaleX(-1)}
 .mam #bod,.mam .near path,.mam #fringe,.mam #head{fill:var(--stone)}
 .mam #trunk path{fill:none;stroke:var(--stone);stroke-linecap:round;stroke-linejoin:round}
 .mam .tk1{stroke-width:84}.mam .tk2{stroke-width:56}.mam .tk3{stroke-width:36}
@@ -385,15 +385,15 @@ footer a:hover{color:var(--ochre)}
   const hex = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
   const mix = (a, b, t) => '#' + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - v) * t).toString(16).padStart(2, '0')).join('');
   const smooth = t => t * t * (3 - 2 * t);
-  let lastSeasonPaint = -1, weatherDue = 0;
+  let lastSeasonPaint = -1;
   function seasonAt(d) {
     const s = d / SEASON, i = Math.floor(s) % 4, f = s - Math.floor(s);
     const t = smooth(Math.max(0, (f - 0.7) / 0.3)); // hold most of the season, blend over its last 30%
     return [SEASONS[i], SEASONS[(i + 1) % 4], t];
   }
   function paintSeason() {
-    if (Math.abs(g - lastSeasonPaint) < 2) return; lastSeasonPaint = g;
-    const [a, b, t] = seasonAt(g), st = header.style;
+    if (Math.abs(walked - lastSeasonPaint) < 2) return; lastSeasonPaint = walked;
+    const [a, b, t] = seasonAt(walked), st = header.style;
     a.sky.forEach((c, k) => st.setProperty('--s' + k, mix(c, b.sky[k], t)));
     st.setProperty('--far', mix(a.far, b.far, t));
     st.setProperty('--near', mix(a.near, b.near, t));
@@ -411,7 +411,7 @@ footer a:hover{color:var(--ochre)}
   }
   const RATE = {snow: 9, leaf: 3, petal: 3, fly: 2.5}; // per second, at full strength
   function tickWeather(dt) {
-    const [a, b, t] = seasonAt(g);
+    const [a, b, t] = seasonAt(walked);
     for (const [s, k] of [[a, 1 - t], [b, t]]) {
       if (k <= 0.02) continue;
       const n = RATE[s.w] * k * dt / 1000 * (header.clientWidth / 1280);
@@ -420,7 +420,7 @@ footer a:hover{color:var(--ochre)}
   }
   const sky = header.querySelector('.sky');
   let g = 0, phase = 0, amp = 0, raf = 0, last = 0, active = links[0];
-  const footX = local => mam.offsetLeft + mam.offsetWidth - (local + 20) / 981 * mam.offsetWidth; // facing right
+  const footX = local => { const u = (local + 20) / 981 * mam.offsetWidth; return mam.offsetLeft + (dir > 0 ? mam.offsetWidth - u : u); };
   function dust(px, n = 4) {
     for (let i = 0; i < n; i++) {
       const s = document.createElement('i');
@@ -434,21 +434,22 @@ footer a:hover{color:var(--ochre)}
       dusts.appendChild(s);
     }
   }
-  function pose() {
-    const a = SWING * amp * Math.sin(phase);
+  function pose(extra = 0) {
+    const A = Math.max(smooth(amp), extra);
+    const a = SWING * A * Math.sin(phase);
     for (const [id, [cx, cy]] of Object.entries(legs)) {
       const sign = (id === 'lf1' || id === 'lr2') ? 1 : -1; // diagonal pairs move together
       el(id).setAttribute('transform', `${id.endsWith('2') ? 'translate(-44,0) ' : ''}rotate(${(sign * a).toFixed(2)} ${cx} ${cy})`);
     }
-    const dip = amp * 1.6 * (1 - Math.abs(Math.cos(phase))); // heaviest at footfall
-    const roll = amp * 0.7 * Math.sin(2 * phase);
+    const dip = A * 1.6 * (1 - Math.abs(Math.cos(phase))); // heaviest at footfall
+    const roll = A * 0.7 * Math.sin(2 * phase);
     const bt = `translate(0 ${(dip * 11).toFixed(1)}) rotate(${(-roll).toFixed(2)} 480 310)`; // body sinks on each footfall
     el('bod').setAttribute('transform', bt);
     el('head').setAttribute('transform', bt);
     el('tusk').setAttribute('transform', bt);
     el('eye').setAttribute('transform', bt);
-    { const tt = bt + ` rotate(${(amp * 4 * Math.sin(phase + 0.6)).toFixed(2)} 192 240)`; el('trunk').setAttribute('transform', tt); el('gapm').setAttribute('transform', tt); } // trunk swings, its gap with it
-    el('fringe').setAttribute('transform', bt + ` translate(0 450) skewX(${(-amp * 2.5 * Math.cos(phase)).toFixed(2)}) translate(0 -450)`); // hair swings from its roots
+    { const tt = bt + ` rotate(${(A * 4 * Math.sin(phase + 0.6)).toFixed(2)} 192 240)`; el('trunk').setAttribute('transform', tt); el('gapm').setAttribute('transform', tt); } // trunk swings, its gap with it
+    el('fringe').setAttribute('transform', bt + ` translate(0 450) skewX(${(-A * 2.5 * Math.cos(phase)).toFixed(2)}) translate(0 -450)`); // hair swings from its roots
     // the world scrolls left past the mammoth; each layer wraps at its tile width
     for (const [node, f, w, prop] of LAYERS) { const v = `${(-(g * f % w)).toFixed(1)}px 0`; node.style[prop] = v; if (prop === 'maskPosition') node.style.webkitMaskPosition = v; }
     paintSeason();
@@ -456,35 +457,68 @@ footer a:hover{color:var(--ochre)}
     header.style.setProperty('--sx', (-(g * 0.03 % 730)).toFixed(1) + 'px');
     dusts.style.transform = `translateX(${(-g).toFixed(1)}px)`;
   }
+  // dir: +1 walking right (forward, the world scrolls left), -1 walking back left.
+  // To reach a title on the other side the mammoth stops, turns round and walks
+  // that way, with the titles moving with the ground; it only turns when it must.
+  const dir = 1; let walked = 0; // always walking right; the world scrolls left
   function step(t) {
     const dt = Math.min(100, t - last); last = t;
+    amp = Math.min(1, amp + dt / 800); // ease into the walk
     // heavy gait: slower as a foot plants, surging mid-stride
     const gait = 0.55 + 0.45 * Math.abs(Math.cos(phase));
-    const v = SPEED * dt * gait * Math.max(amp, 0.2);
+    const v = SPEED * dt * gait * smooth(amp);
     const before = Math.floor((phase - Math.PI / 2) / Math.PI);
-    g += v;
+    g += v; walked += v;
+    if (rowX > rowTarget) { rowX -= Math.min(v, rowX - rowTarget); wrapRow(); placeRow(); } // the titles ride with the ground
     phase += v / STRIDE * 2 * Math.PI;
     const now = Math.floor((phase - Math.PI / 2) / Math.PI);
     if (now !== before) dust(footX(now % 2 ? 271 : 813)); // a footfall: alternate front and rear feet
-    amp = Math.min(1, amp + dt / 900);
     tickWeather(dt);
     pose();
     raf = requestAnimationFrame(step);
   }
   function go() { if (!raf && !reduce.matches) { last = performance.now(); raf = requestAnimationFrame(step); } }
-  function halt() { cancelAnimationFrame(raf); raf = 0; amp = 0; pose(); }
+  function halt() { cancelAnimationFrame(raf); raf = 0; amp = 0; rowX = rowTarget; wrapRow(); placeRow(); pose(); }
   reduce.addEventListener('change', () => reduce.matches ? halt() : go());
-  // slide the titles so this link is centred over the mammoth
-  const slide = a => { row.style.transform = `translateX(${(win.clientWidth / 2 - (a.offsetLeft + a.offsetWidth / 2)).toFixed(1)}px)`; };
-  function setActive(a) {
-    links.forEach(l => l.classList.toggle('on', l === a));
-    active = a; slide(a);
+  // ---- the titles: an endless strip that only ever moves left, with the ground ----
+  // Five copies of the titles side by side (the real links are the middle copy; the
+  // others are for show and skipped by keyboard and screen readers). To reach a title,
+  // the strip slides on to its next copy coming round; it wraps by one copy unseen.
+  const COPIES = 5, MID = 2;
+  const rule = row.querySelector('.rule');
+  for (let k = 0; k < COPIES; k++) {
+    if (k === MID) continue;
+    links.forEach((l, i) => {
+      const c = l.cloneNode(true);
+      c.setAttribute('aria-hidden', 'true'); c.tabIndex = -1; c.dataset.i = i;
+      c.addEventListener('click', () => setActive(links[i]));
+      if (k < MID) row.insertBefore(c, links[0]); else row.insertBefore(c, rule);
+    });
   }
-  links.forEach(a => {
-    a.addEventListener('click', () => setActive(a));
-    a.addEventListener('focus', () => slide(a));            // keyboard: bring the focused title into view
-    a.addEventListener('blur', () => slide(active));
-  });
+  links.forEach((l, i) => { l.dataset.i = i; });
+  const every = [...row.querySelectorAll('a')];
+  let rowX = 0, rowTarget = 0;
+  const setW = () => every[links.length].offsetLeft - every[0].offsetLeft; // width of one copy
+  const mid = a => a.offsetLeft + a.offsetWidth / 2;                        // centre, in the middle copy
+  const placeRow = () => { row.style.transform = `translateX(${rowX.toFixed(1)}px)`; };
+  function wrapRow() {
+    // keep the point under the mammoth inside the middle copy; shifting by one copy looks identical
+    const W = setW(), start = every[links.length * MID].offsetLeft, C = win.clientWidth / 2;
+    while (C - rowX >= start + W) { rowX += W; rowTarget += W; }
+    while (C - rowX < start) { rowX -= W; rowTarget -= W; }
+  }
+  const slide = (a, snap) => {
+    const C = win.clientWidth / 2;
+    if (snap || !raf) { rowX = rowTarget = C - mid(a); placeRow(); return; }
+    const W = setW(), d = (((mid(a) - (C - rowX)) % W) + W) % W; // distance to its next copy ahead
+    rowTarget = rowX - (d < 0.5 ? 0 : d);
+  };
+  function setActive(a) {
+    every.forEach(l => l.classList.toggle('on', +l.dataset.i === links.indexOf(a)));
+    if (a !== active) slide(a);
+    active = a;
+  }
+  links.forEach(a => a.addEventListener('click', () => setActive(a)));
   // follow the page. One rule, checked on every scroll: the active section is the
   // last one whose top has passed 40% of the way down the screen; at the very
   // bottom of the page it is the last section (too short to reach that line).
@@ -506,11 +540,10 @@ footer a:hover{color:var(--ochre)}
   }));
   addEventListener('scrollend', () => { if (clicked) release(); });
   addEventListener('scroll', check, {passive: true});
-  // first position without the slide animation
-  row.style.transition = 'none';
+  // first position: in place, no travel
   setActive(location.hash ? (links.find(a => a.hash === location.hash) || current()) : current());
-  row.offsetWidth; row.style.transition = '';
-  const fit = new ResizeObserver(() => slide(active)); // fonts loading, window resizing
+  slide(active, true);
+  const fit = new ResizeObserver(() => slide(active, true)); // fonts loading, window resizing
   fit.observe(win); fit.observe(row);
   pose(); go();
 }
